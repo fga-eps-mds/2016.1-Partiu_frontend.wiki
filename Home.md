@@ -1,1 +1,0 @@
-Bem vindo a wiki do #Partiu!
