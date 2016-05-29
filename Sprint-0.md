@@ -16,6 +16,10 @@
     <td></td>
   </tr>
   <tr>
+    <td>Pontuação:</td>
+    <td>3 pontos.</td>
+  </tr>
+  <tr>
     <td>Responsáveis:</td>
     <td>Vital</td>
   </tr>
