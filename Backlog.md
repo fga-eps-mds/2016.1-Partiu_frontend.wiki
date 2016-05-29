@@ -13,3 +13,4 @@
 |US11|Eu, como desenvolvedor, desejo configurar o Karma para poder testar o ­frontend.|3 pontos.|
 |US12|Eu, como passageiro, desejo entrar em uma carona existente para poder participar da viagem.|5 pontos.|
 |US13|Eu, como desenvolvedor, desejo gerar um aplicativo android para poder usar a aplicação em um celular android.|3 pontos.|
+|US14|Eu, como passageiro, desejo visualizar os detalhes de uma carona para obter todas as informações necessárias.|3 pontos.|
