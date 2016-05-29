@@ -16,3 +16,4 @@
 |US14|Eu, como passageiro, desejo visualizar os detalhes de uma carona para obter todas as informações necessárias.|3 pontos.|
 |US15|Eu, como desenvolvedor, desejo autenticar quem vai poder mecher nos dados do servidor para obter uma melhor segurança dos dados da aplicação.|3 pontos.|
 |US16|Eu, como desenvolvedor, desejo salvar todos os dados disponíveis no servidor ao criar uma nova carona.|2 pontos.|
+|US17|Eu, como passageiro, desejo visualizar os perfis dos motoristas para obter mais informações sobre os mesmos.|2 pontos.|
