@@ -11,3 +11,4 @@
 |US09|Eu, como desenvolvedor, desejo conseguir visualizar o perfil do Facebook através do aplicativo.|3 pontos.|
 |US10|Eu, como desenvolvedor, desejo utilizar o id do facebook nos usuários da aplicação para poder fazer as requisições corretamente.|8 pontos.|
 |US11|Eu, como desenvolvedor, desejo configurar o Karma para poder testar o ­frontend.|3 pontos.|
+|US12|Eu, como passageiro, desejo entrar em uma carona existente para poder participar da viagem.|5 pontos.|
