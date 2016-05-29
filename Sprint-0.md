@@ -177,4 +177,7 @@
 
 ### Burndown
 
+![1. Burndown Sprint 0](http://lappis.unb.br/redmine/attachments/download/4175/sprint0.png)
+
+
 ### Retrospectiva
