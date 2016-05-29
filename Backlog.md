@@ -9,5 +9,5 @@
 |US07|Eu, como desenvolvedor, desejo refatorar o service.js para que as factories sejam separadas das services.|2 pontos.|
 |US08|Eu, como desenvolvedor, desejo conseguir gravar a imagem do Facebook no servidor. |1 ponto.|
 |US09|Eu, como desenvolvedor, desejo conseguir visualizar o perfil do Facebook através do aplicativo.|3 pontos.|
-|US10|Eu, como desenvolvedor, desejo utilizar o id do facebook nos usuários da aplicação para poder fazer as requisições corretamente.|2 pontos.|
+|US10|Eu, como desenvolvedor, desejo utilizar o id do facebook nos usuários da aplicação para poder fazer as requisições corretamente.|8 pontos.|
 |US11|Eu, como desenvolvedor, desejo configurar o Karma para poder testar o ­frontend.|3 pontos.|
