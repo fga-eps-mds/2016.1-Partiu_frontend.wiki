@@ -21,7 +21,7 @@
   </tr>
   <tr>
     <td>Responsáveis:</td>
-    <td>Vital</td>
+    <td>Vital e Wilton.</td>
   </tr>
 </table>
 
@@ -43,7 +43,7 @@
   </tr>
   <tr>
     <td>Responsáveis:</td>
-    <td>Sconetto</td>
+    <td>Miguel e Gustavo.</td>
   </tr>
 </table>
 
@@ -65,7 +65,7 @@
   </tr>
   <tr>
     <td>Responsáveis:</td>
-    <td>Sconetto</td>
+    <td>Sconetto.</td>
   </tr>
 </table>
 
@@ -87,7 +87,7 @@
   </tr>
   <tr>
     <td>Responsáveis:</td>
-    <td>Vital</td>
+    <td>Dylan e Sconetto.</td>
   </tr>
 </table>
 <table>
@@ -108,7 +108,7 @@
   </tr>
   <tr>
     <td>Responsáveis:</td>
-    <td>Daniel</td>
+    <td>Daniel e Miguel.</td>
   </tr>
 </table>
 <table>
@@ -129,7 +129,7 @@
   </tr>
   <tr>
     <td>Responsáveis:</td>
-    <td>Arnaud</td>
+    <td>Arnaud e Eduardo.</td>
   </tr>
 </table>
 <table>
@@ -150,7 +150,7 @@
   </tr>
   <tr>
     <td>Responsáveis:</td>
-    <td>Dylan</td>
+    <td>Dylan e Sconetto.</td>
   </tr>
 </table>
 <table>
