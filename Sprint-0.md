@@ -2,7 +2,7 @@
 <br>
 
 1. <a href="#historias">Histórias planejadas.</a>
-1. <a href="#burndown">Burndown.</a>
+1. <a href="#burn">Burndown.</a>
 1. <a href="#retrospectiva">Retrospectiva</a>
 
 <a name="historias" />
@@ -180,7 +180,7 @@
   </tr>
 </table>
 
-<a name="burndown" />
+<a name="burn" />
 ### Burndown
 
 ![1. Burndown Sprint 0](http://lappis.unb.br/redmine/attachments/download/4175/sprint0.png)
