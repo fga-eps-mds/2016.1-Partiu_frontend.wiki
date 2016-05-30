@@ -1,1 +1,165 @@
-Sprint 1 - 21/05 à 28/05
+# Sprint 1 - 21/05 à 28/05
+<br>
+
+1. <a href="#historias">Histórias planejadas.</a>
+1. <a href="#burn">Burndown.</a>
+1. <a href="#retrospectiva">Retrospectiva</a>
+
+<a name="historias" />
+### Histórias de Usuário
+
+<table>
+  <tr>
+    <td colspan="2"><b>US10 - Corrigir id do frontend.</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Eu, como desenvolvedor, desejo utilizar o id do facebook nos usuários da aplicação para poder fazer as requisições corretamente.</td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td>Possuir uma relação de equivalência de um id dentro da aplicação com o id do facebook.</td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>2 pontos.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Eduardo e Dylan.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="2"><b>US04 - Realizar testes do frontend.</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Eu, como desenvolvedor, desejo aumentar a porcentagem de cobertura de testes para assegurar uma maior qualidade do produto.</td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td>20% no mínimo de cobertura de testes.</td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>5 pontos.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Miguel e Gustavo.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="2"><b>US13 - Gerar build funcional do android.</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Eu, como desenvolvedor, desejo gerar um aplicativo android para poder usar a aplicação em um celular android.</td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td>Todas as funcionalidades devem estar funcionando corretamente no aplicativo.</td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>3 ponto.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Miguel e Sconetto.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="2"><b>US03 - Agendar caronas.</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Eu, como motorista, desejo poder agendar caronas para não precisar criá-las diariamente.</td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td>A partir do menu principal da aplicação.<br>
+Deve ser possível selecionar os dias e horários nos quais uma carona será criada.<br>
+O motorista pode desativar , editar e excluir as caronas agendadas.</td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>8 pontos.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Arnaud e Daniel.</td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td colspan="2"><b>US14 - Visualizar detalhes de uma carona.</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Eu, como passageiro, desejo visualizar os detalhes de uma carona para obter todas as informações necessárias.</td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td>A partir da tela de pesquisar carona.<br>
+Deverá mostrar todas as informações referentes à carona selecionada.</td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>3 pontos.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Vital e Wilton.</td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td colspan="2"><b>US12 - Entrar em uma carona.</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Eu, como passageiro, desejo entrar em uma carona existente para poder participar da viagem.</td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td>A partir da tela de detalhes de uma carona.<br>
+Deve ser possível entrar na carona escolhida.<br>
+O motorista deve aceitar ou recusar a entrada do passageiro na carona.</td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>5 pontos.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Vital e Wilton.</td>
+  </tr>
+</table>
+<a name="burn" />
+### Burndown
+
+![1. Burndown Sprint 0](http://lappis.unb.br/redmine/attachments/download/4175/sprint0.png)
+
+|História|Data de Conclusão|Pontuação|
+|------|---------|-------|
+|US06|18/05|1|
+|US07|19/05|2|
+|US05|21/05|8|
+|US01|21/05|3|
+|US08|21/05|1|
+|US11|21/05|3|
+|US10|Não concluída|8|
+
+<a name="retrospectiva" />
+### Retrospectiva
+
+|Pontos positivos|Pontos negativos|A melhorar|
+|------|---------|-------|
+||||
