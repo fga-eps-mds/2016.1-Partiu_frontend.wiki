@@ -178,6 +178,11 @@
 ### Burndown
 
 ![1. Burndown Sprint 0](http://lappis.unb.br/redmine/attachments/download/4175/sprint0.png)
-
+US06 - 18/05
+US07 - 19/05
+US05 - 21/05
+US01 - 21/05
+US08 - 21/05
+US10 - Não concluída
 
 ### Retrospectiva
