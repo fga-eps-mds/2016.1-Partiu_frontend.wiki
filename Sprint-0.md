@@ -178,6 +178,7 @@
 ### Burndown
 
 ![1. Burndown Sprint 0](http://lappis.unb.br/redmine/attachments/download/4175/sprint0.png)
+
 |História|Data de Conclusão|Pontuação|
 |------|---------|-------|
 |US06|18/05|1|
