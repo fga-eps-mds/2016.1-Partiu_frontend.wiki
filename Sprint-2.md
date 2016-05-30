@@ -1,4 +1,4 @@
-# Sprint 0 - 28/05 à 04/06
+# Sprint 2 - 28/05 à 04/06
 <br>
 
 1. <a href="#historias">Histórias planejadas.</a>
