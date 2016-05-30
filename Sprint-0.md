@@ -197,3 +197,7 @@
 
 <a name="retrospectiva" />
 ### Retrospectiva
+
+|Pontos positivos|Pontos negativos|A melhorar|
+|------|---------|-------|
+||||
