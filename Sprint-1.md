@@ -145,21 +145,29 @@ O motorista deve aceitar ou recusar a entrada do passageiro na carona.</td>
 <a name="burn" />
 ### Burndown
 
-![1. Burndown Sprint 0](http://lappis.unb.br/redmine/attachments/download/4175/sprint0.png)
+![1. Burndown Sprint 1](http://lappis.unb.br/redmine/attachments/download/4176/sprint1.png)
 
 |História|Data de Conclusão|Pontuação|
 |------|---------|-------|
-|US06|18/05|1|
-|US07|19/05|2|
-|US05|21/05|8|
-|US01|21/05|3|
-|US08|21/05|1|
-|US11|21/05|3|
-|US10|Não concluída|8|
+|US04|28/05|5|
+|US10|28/05|2|
+|US03|Não concluída|8|
+|US12|Não concluída|5|
+|US13|Não concluída|3|
+|US14|Não concluída|3|
 
 <a name="retrospectiva" />
 ### Retrospectiva
 
 |Pontos positivos|Pontos negativos|A melhorar|
 |------|---------|-------|
-||||
+|Alto aprendizado.|Dificuldade em entender as histórias.|Conversar mais com o scrum master.|
+|Critérios de aceitação.|Dificuldade de se encontrar fisicamente.|Melhor organização entre os pares.|
+|Maior organização.|Local de trabalho inadequado.|Melhor planejamento das histórias a serem realizadas.|
+|Seguimento da metodologia a risca.|Começar tarde as atividades.|Discutir com a equipe a visão da história.|
+||Interdependências das histórias.|Arrumar integração contínua.|
+||Falta foco em entregáveis.|Redefinir escopo da aplicação.|
+||Equipe sem foco nas suas respectivas histórias.||
+||Integração contínua parou de funcionar.||
+||Aplicação com grande quantidade de bugs.||
+||Má organização do repositório.||
