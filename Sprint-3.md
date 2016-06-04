@@ -11,13 +11,13 @@ _Obs: O gerenciamento do projeto está sendo feito essencialmente com a utiliza�
 
 Histórias e Dívidas:
 
-* [S01US12 - Entrar em uma carona](https://github.com/mdsgpp2016/frontend/issues/30)
-* [S03US20 - Criar página Home no hospedeiro do Backend](https://github.com/mdsgpp2016/frontend/issues/49)
-* [S03DT01 - Cadastrar Veículos](https://github.com/mdsgpp2016/frontend/issues/50)
-* [S03DT02 - Salvar dados no Backend ao criar Carona](https://github.com/mdsgpp2016/frontend/issues/51)
-* [S03US21 - Disponibilizar para o Frontend somente caronas válidas](https://github.com/mdsgpp2016/frontend/issues/53)
-* [S03DT03 - Visualizar detalhes de uma carona](https://github.com/mdsgpp2016/frontend/issues/52)
-* [S03US19 - Lançar aplicativo na PlayStore](https://github.com/mdsgpp2016/frontend/issues/48)
+* [S01US12 - Entrar em uma carona](https://github.com/mdsgpp2016/frontend/issues/30) - 8 pontos
+* [S03US20 - Criar página Home no hospedeiro do Backend](https://github.com/mdsgpp2016/frontend/issues/49) - 2 pontos
+* [S03DT01 - Cadastrar Veículos](https://github.com/mdsgpp2016/frontend/issues/50) - 1 ponto
+* [S03DT02 - Salvar dados no Backend ao criar Carona](https://github.com/mdsgpp2016/frontend/issues/51) - 1 ponto
+* [S03US21 - Disponibilizar para o Frontend somente caronas válidas](https://github.com/mdsgpp2016/frontend/issues/53) - 1 ponto
+* [S03DT03 - Visualizar detalhes de uma carona](https://github.com/mdsgpp2016/frontend/issues/52) - 1 ponto
+* [S03US19 - Lançar aplicativo na PlayStore](https://github.com/mdsgpp2016/frontend/issues/48) - 5 pontos
 
 # 2. Burndown
 
