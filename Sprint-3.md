@@ -7,7 +7,7 @@
 [3. Retrospectiva](https://github.com/mdsgpp2016/frontend/wiki/Sprint-3/_edit#3-retrospectiva)
 
 # 1. Histórias Planejadas
-### Obs: O gerenciamento do projeto está sendo feito essencialmente com a utilização do [ZenHub](https://www.zenhub.io/). Caso você não esteja o utilizando, sua visão das atividades do projeto pode acabar sendo prejudicada. A seguir, será mostrada uma lista das estórias e dívidas da Sprint 3. Para mais informações, é possível acessar a página da atividade, mas é fortemente recomendado a visualização a partir da página [Boards](https://github.com/mdsgpp2016/frontend#boards) (na página de issues do github MarkDown não funciona tão bem).
+_Obs: O gerenciamento do projeto está sendo feito essencialmente com a utilização do [ZenHub](https://www.zenhub.io/). Caso você não esteja o utilizando, sua visão das atividades do projeto pode acabar sendo prejudicada. A seguir, será mostrada uma lista das estórias e dívidas da Sprint 3. Para mais informações, é possível acessar a página da atividade, mas é fortemente recomendado a visualização a partir da página [Boards](https://github.com/mdsgpp2016/frontend#boards) (na página de issues do github MarkDown não funciona tão bem)._
 Histórias e Dívidas:
 
 * [S01US12 - Entrar em uma carona](https://github.com/mdsgpp2016/frontend/issues/30)
