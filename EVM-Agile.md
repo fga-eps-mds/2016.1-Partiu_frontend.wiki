@@ -11,7 +11,7 @@
 - PP - Pontos Planejados
 - PC - Pontos Completados
 - PA - Pontos Adicionados
-- SC - Sprint Cost
+- SC - Custo da Sprint
 - AC - Custo Atual
 - PV - Valor Planejado
 - EV - Valor Agregado
@@ -22,3 +22,9 @@
 
 ## Dados fixos
 ![](http://i.imgur.com/UO0EvqD.png)
+> Siglas
+- BAC - Orçamento disponível
+- L - Tamanho do Sprint em dias
+- PS - Total de Sprints Planejadas
+- SD - Data de início
+- PRP - Pontos Planejados para 2a Release
