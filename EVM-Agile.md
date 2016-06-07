@@ -20,5 +20,5 @@
 - CPI - Índice de performance de custo
 - SPI - Índice de performance planejado
 
-## Resultado
+## Dados fixos
 ![](http://i.imgur.com/UO0EvqD.png)
