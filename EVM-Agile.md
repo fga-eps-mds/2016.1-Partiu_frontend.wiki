@@ -11,7 +11,7 @@
 - PP - Pontos Planejados
 - PC - Pontos Completados
 - PA - Pontos Adicionados
-- SC - 
+- SC - Sprint Cost
 - AC - Custo Atual
 - PV - Valor Planejado
 - EV - Valor Agregado
