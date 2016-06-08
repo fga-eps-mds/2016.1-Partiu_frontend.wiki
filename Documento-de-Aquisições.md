@@ -13,19 +13,19 @@ O objetivo deste plano é descrever formalmente o processo de aquisição de rec
 <a name="desc" />
 ### Descrição dos Processos e Procedimentos de Gerenciamento de Aquisições
 
-* **[[Identificação da necessidade de Aquisição]]**
+* **Identificação da necessidade de Aquisição**
 Uma vez identificada a necessidade de aquisição de um determinado bem ou serviço para o projeto, o membro que fez esta identificação deve relatar aos demais integrantes a necessidade desta aquisição e justificar a escolha da mesma.
 
-2.2 Levantamento de contra propostas
+* **Levantamento de contra propostas**
 Após receber a solicitação da aquisição necessária para o projeto, os demais membros deverão procurar por recursos concorrentes que atendam à necessidade levantada na etapa anterior além de fornecedores alternativos.
 
-2.3 Condução da aquisição
+* **Condução da aquisição**
 Após ser discutido entre todos os membros do projeto, caso a necessidade de aquisição do recurso não seja viável, descarta-se a possibilidade de aquisição da mesma. Caso contrário será definido um responsável e uma data para realizar a aquisição.
 
-2.4 Controle e acompanhamento da aquisição
+* **Controle e acompanhamento da aquisição**
 Etapa na qual o responsável pela aquisição fará o acompanhamento e monitoramento de eventuais mudanças no decorrer do processo de aquisição, conforme sejam necessárias.
 
-2.5 Registro de Aquisições
+* **Registro de Aquisições**
 Etapa de finalização da aquisição dos recursos, garantindo que todo o processo de identificação, levantamento de contra propostas, condução e controle foram efetuados de maneira eficaz e o registro da documentação das aquisições na tabela abaixo:
 
 <a name="tab" /> 
