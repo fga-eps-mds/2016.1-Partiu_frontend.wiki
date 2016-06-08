@@ -27,12 +27,12 @@ Etapa na qual o responsável pela aquisição fará o acompanhamento e monitoram
 2.5 Registro de Aquisições
 Etapa de finalização da aquisição dos recursos, garantindo que todo o processo de identificação, levantamento de contra propostas, condução e controle foram efetuados de maneira eficaz e o registro da documentação das aquisições na tabela abaixo:
 
-<a name="tab" />
-### Tabela de Aquisições
+
 
 <table>
   <tr>
-    <td colspan="2"><b>US01 - Configurar e implantar integração contínua.</b></td>
+    <td colspan="2"><b><a name="tab" />
+### Tabela de Aquisições.</b></td>
   </tr>
   <tr>
     <td>Descrição:</td>
