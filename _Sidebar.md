@@ -1,5 +1,5 @@
-* **Home**
-* **EVM Agile**
+* **[[Home]]**
+* **[[EVM Agile]]**
 * **Sprints**
     * [[Sprint 0]]
     * [[Sprint 1]]
