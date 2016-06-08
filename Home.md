@@ -13,7 +13,7 @@
 ***
 
 > ## Release 1
-com isso toda a documentação e seu desenvolvimento foi mantido dentro do Repositório do [Redmine UnB](http://lappis.unb.br/redmine/projects/grupo-22/wiki).
+A documentação referente à primeira release do desenvolvimento do projeto, a qual utilizou se da metodologia de desenvolvimento tradicional (RUP) pode ser encontrada na Wiki do [Redmine UnB](http://lappis.unb.br/redmine/projects/grupo-22/wiki).
 
 ***
 
