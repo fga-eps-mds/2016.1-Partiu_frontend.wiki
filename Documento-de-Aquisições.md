@@ -35,14 +35,11 @@ Etapa de finalização da aquisição dos recursos, garantindo que todo o proces
     <td colspan="2"><b>Aquisições da 2ª Release</b></td>
   </tr>
   <tr>
-    <td>Descrição:</td>
-    <td>Descrição:</td>
-    <td>Descrição:</td>
-    <td>Descrição:</td>
-    <td>Descrição:</td>
-    <td>Descrição:</td>
-    <td>Descrição:</td>
-    <td>Descrição:</td>
+    <td>ID:</td>
+    <td>Item:</td>
+    <td>Valor(R$):</td>
+    <td>Quantidade:</td>
+    <td>Total:</td>
   </tr>
 </table>
 
