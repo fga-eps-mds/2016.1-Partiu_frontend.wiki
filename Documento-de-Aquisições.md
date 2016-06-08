@@ -56,6 +56,20 @@ Etapa de finalização da aquisição dos recursos, garantindo que todo o proces
     <td>2</td>
     <td>223.80</td>
   </tr>
+  <tr>
+    <td>3</td>
+    <td>Cartolinas e post it</td>
+    <td>31.50</td>
+    <td>1</td>
+    <td>31.50</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Publicação na PlayStore</td>
+    <td>97.87</td>
+    <td>1</td>
+    <td>97.87</td>
+  </tr>
 </table>
 
 <a name="tab" /> 
