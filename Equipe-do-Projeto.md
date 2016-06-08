@@ -1,7 +1,7 @@
 # Equipe do Projeto
 <br>
 
-## h3. Gerentes de Projeto
+## Gerentes de Projeto
 
 |Nome|E-mail|GitHub|
 |:--------------------------:|:-------------------|:-------------|
