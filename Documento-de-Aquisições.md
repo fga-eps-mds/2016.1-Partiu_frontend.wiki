@@ -1,10 +1,17 @@
 # Documento de Aquisições
 <br>
 
-1. Objetivo
+1. <a href="#objetivo">Objetivo.</a>
+1. <a href="#desc">Descrição dos Processos e Procedimentos de Gerenciamento de Aquisições.</a>
+1. <a href="#retrospectiva">Retrospectiva</a>
+
+<a name="objetivo" />
+### Objetivo
 O objetivo deste plano é descrever formalmente o processo de aquisição de recursos, tanto de bens quanto serviços, para o projeto. Contendo planejamento, descrição, evolução e custo, de cada uma das propostas de compra, que se fizerem necessárias, até a sua real aquisição.
 
-2. Descrição dos Processos e Procedimentos de Gerenciamento de Aquisições
+<a name="desc" />
+### Descrição dos Processos e Procedimentos de Gerenciamento de Aquisições
+
 2.1 Identificação da necessidade de Aquisição
 Uma vez identificada a necessidade de aquisição de um determinado bem ou serviço para o projeto, o membro que fez esta identificação deve relatar aos demais integrantes a necessidade desta aquisição e justificar a escolha da mesma.
 
