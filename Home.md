@@ -25,6 +25,9 @@ A documentação e resultados obtidos referente à primeira release do desenvolv
     * [[Sprint 3]]
     * [[Sprint 4]]
     * [[Sprint 5]]
+* **Encerramento Release 2**
+    * [[Release Notes]]
+    * [[Postmortem]]
 
 ***
 
