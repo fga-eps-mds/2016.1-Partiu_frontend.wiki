@@ -71,7 +71,7 @@ Etapa de finalização da aquisição dos recursos, garantindo que todo o proces
     <td>97.87</td>
   </tr>
   <tr>
-    <td colspan="-5"><b>Aquisições da 2ª Release</b></td>
+    <td colspan="5"><b>Total: 638.17</b></td>
   </tr>
 </table>
 
