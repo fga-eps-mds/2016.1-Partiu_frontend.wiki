@@ -18,3 +18,18 @@ A documentação e resultados obtidos referente à primeira release do desenvolv
 ***
 
 > ##Release 2
+* **Sprints**
+    * [[Sprint 0]]
+    * [[Sprint 1]]
+    * [[Sprint 2]]
+    * [[Sprint 3]]
+    * [[Sprint 4]]
+    * [[Sprint 5]]
+
+***
+
+> ##Custo do Projeto
+* **Release 1**
+    * Custo R1
+* **Release 2**
+    * Custo R2
