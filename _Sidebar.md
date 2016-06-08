@@ -1,6 +1,7 @@
 * **[[Home]]**
 * **[[EVM Agile]]**
 * **[[Backlog]]**
+* **[[Documento de Aquisições]]**
 * **Sprints**
     * [[Sprint 0]]
     * [[Sprint 1]]
