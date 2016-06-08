@@ -12,8 +12,9 @@
 
 ***
 
-> [Release 1](http://lappis.unb.br/redmine/projects/grupo-22/wiki)
+> ## Release 1
+com isso toda a documentação e seu desenvolvimento foi mantido dentro do Repositório do [Redmine UnB](http://lappis.unb.br/redmine/projects/grupo-22/wiki).
 
 ***
 
-> Release 2
+> ##Release 2
