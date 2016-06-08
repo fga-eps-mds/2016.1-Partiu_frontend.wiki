@@ -1,6 +1,3 @@
-# Equipe do Projeto
-<br>
-
 ## Gerentes de Projeto
 
 |Nome|E-mail|GitHub|
@@ -14,11 +11,11 @@
 
 |Nome                        |E-mail              |GitHub        |
 |:--------------------------:|:-------------------|:-------------|
-|Daniel Moura da Silva         |danmoura17@gmail.com                |"danmoura17":https://github.com/danmoura17        |
-|Eduardo Quintino Gomes        |eduardoqgomes@gmail.com             |"eduqg":https://github.com/eduqg                  |
-|João Pedro Sconetto           |sconetto.joao@gmail.com             |"sconetto":https://github.com/sconetto            |
-|Miguel Pimentel               |miguelpimentel2013@gmail.com        |"miguelpimentel":https://github.com/miguelpimentel|
-|Victor Hugo Arnaud Deon       |victorhad@gmail.com                 |"VictorArnaud":https://github.com/VictorArnaud    |
+|Daniel Moura da Silva       |danmoura17@gmail.com|[danmoura17](https://github.com/danmoura17)|
+|Eduardo Quintino Gomes      |eduardoqgomes@gmail.com|[eduqg](https://github.com/eduqg)|
+|João Pedro Sconetto         |sconetto.joao@gmail.com|[sconetto](https://github.com/sconetto)|
+|Miguel Pimentel             |miguelpimentel2013@gmail.com      |[miguelpimentel](https://github.com/miguelpimentel)|
+|Victor Hugo Arnaud Deon     |victorhad@gmail.com|[VictorArnaud](https://github.com/VictorArnaud)|
 
 ## Consultores
 
