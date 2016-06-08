@@ -13,7 +13,7 @@ O objetivo deste plano é descrever formalmente o processo de aquisição de rec
 <a name="desc" />
 ### Descrição dos Processos e Procedimentos de Gerenciamento de Aquisições
 
-2.1 Identificação da necessidade de Aquisição
+* **[[Identificação da necessidade de Aquisição]]**
 Uma vez identificada a necessidade de aquisição de um determinado bem ou serviço para o projeto, o membro que fez esta identificação deve relatar aos demais integrantes a necessidade desta aquisição e justificar a escolha da mesma.
 
 2.2 Levantamento de contra propostas
