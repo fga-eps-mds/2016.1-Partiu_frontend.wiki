@@ -1,4 +1,5 @@
 * **[[Home]]**
+* **[[Equipe do Projeto]]**
 * **[[EVM Agile]]**
 * **[[Backlog]]**
 * **[[Documento de Aquisições]]**
