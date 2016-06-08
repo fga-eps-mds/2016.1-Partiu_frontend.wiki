@@ -1,6 +1,7 @@
 > h3. Gerentes de Projeto
 
 |Nome|E-mail|GitHub|
+|:----:|:----|:----|
 |Dylan Jefferson M. G. Guedes|djmgguedes@gmail.com|"DylanGuedes":https://github.com/DylanGuedes|
 |Eduardo Vital Alencar Cunha |vitaldu@gmail.com                   |"vital-edu":https://github.com/vital-edu      |
 |Gustavo Cavalcante          |gustavo.cavalcante.oliveira@live.com|"gutioliveira":https://github.com/gutioliveira|
