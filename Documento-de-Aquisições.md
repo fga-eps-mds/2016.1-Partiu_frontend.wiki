@@ -3,7 +3,7 @@
 
 1. <a href="#objetivo">Objetivo.</a>
 1. <a href="#desc">Descrição dos Processos e Procedimentos de Gerenciamento de Aquisições.</a>
-1. <a href="#retrospectiva">Retrospectiva</a>
+1. <a href="#tab">Tabela de Aquisições</a>
 
 <a name="objetivo" />
 ### Objetivo
@@ -26,6 +26,31 @@ Etapa na qual o responsável pela aquisição fará o acompanhamento e monitoram
 
 2.5 Registro de Aquisições
 Etapa de finalização da aquisição dos recursos, garantindo que todo o processo de identificação, levantamento de contra propostas, condução e controle foram efetuados de maneira eficaz e o registro da documentação das aquisições na tabela abaixo:
+
+<a name="tab" />
+### Tabela de Aquisições
+
+<table>
+  <tr>
+    <td colspan="2"><b>US01 - Configurar e implantar integração contínua.</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Eu, como desenvolvedor, desejo ter integração continua para a branch devel sempre esteja com as últimas atualizações sem haver testes falhando.</td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>3 pontos.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Vital e Wilton.</td>
+  </tr>
+</table>
 
 ID	Item a ser Adquirido	Necessidade/Finalidade	Valor (R$)	Quantidade	Total (R$)	Fornecedor	Observação
 1	Notebook Avell	Desenvolvimento	2,199.00	9	19,791.00	Avell	Aquisição fictícia levantado apenas para os dados do projeto
