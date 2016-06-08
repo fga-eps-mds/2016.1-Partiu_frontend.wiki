@@ -20,7 +20,6 @@ A documentação e resultados obtidos referente à primeira release do desenvolv
 > ##Release 2
 * **Planejamento**
     * [[Backlog]]
-    * [[Sprint 1]]
 * **Sprints**
     * [[Sprint 0]]
     * [[Sprint 1]]
@@ -28,11 +27,15 @@ A documentação e resultados obtidos referente à primeira release do desenvolv
     * [[Sprint 3]]
     * [[Sprint 4]]
     * [[Sprint 5]]
+* **Monitoramento**
+    * [[EVM Agile]]
 * **Solução**
     * [link para PlayStore](link)
 * **Encerramento Release 2**
     * [[Release Notes]]
     * [[Postmortem]]
+* **Apresentação**
+    * [PPT Google Drive](link)
 
 ***
 
