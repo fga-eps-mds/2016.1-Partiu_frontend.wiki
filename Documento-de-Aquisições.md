@@ -31,8 +31,7 @@ Etapa de finalização da aquisição dos recursos, garantindo que todo o proces
 
 <table>
   <tr>
-    <td colspan="2"><b><a name="tab" />
-### Tabela de Aquisições.</b></td>
+    <td colspan="2"><b><a name="tab" /> ### Tabela de Aquisições.</b></td>
   </tr>
   <tr>
     <td>Descrição:</td>
