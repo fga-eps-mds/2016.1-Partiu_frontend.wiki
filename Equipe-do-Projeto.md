@@ -1,6 +1,6 @@
 > h3. Gerentes de Projeto
 
-|_.Nome                      |_.E-mail                            |_.GitHub                                      |
+|Nome                      |E-mail                            |GitHub                                      |
 |Dylan Jefferson M. G. Guedes|djmgguedes@gmail.com                |"DylanGuedes":https://github.com/DylanGuedes  |
 |Eduardo Vital Alencar Cunha |vitaldu@gmail.com                   |"vital-edu":https://github.com/vital-edu      |
 |Gustavo Cavalcante          |gustavo.cavalcante.oliveira@live.com|"gutioliveira":https://github.com/gutioliveira|
@@ -8,7 +8,7 @@
 
 > h3. Desenvolvedores
 
-|_.Nome                        |_.*E-mail*                          |_.*GitHub*                                        |
+|Nome                        |E-mail                          |GitHu                                       |
 |Daniel Moura da Silva         |danmoura17@gmail.com                |"danmoura17":https://github.com/danmoura17        |
 |Eduardo Quintino Gomes        |eduardoqgomes@gmail.com             |"eduqg":https://github.com/eduqg                  |
 |João Pedro Sconetto           |sconetto.joao@gmail.com             |"sconetto":https://github.com/sconetto            |
@@ -19,6 +19,6 @@
 
 > h3. Consultores
 
-|_.Nome                          |_.E-mail                            |_.GitHub                                    |
+|Nome                          |E-mail                            |GitHub                                    |
 |Marcelo Herton Pereira Ferreira |marcelohpf@gmail.com                |"marcelohpf":https://github.com/marcelohpf    |
 |Omar Faria dos Santos Junior    |omarroinuj@gmail.com                |"omarroinuj":https://github.com/omarroinuj    |
