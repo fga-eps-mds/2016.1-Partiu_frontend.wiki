@@ -32,14 +32,14 @@ Etapa de finalização da aquisição dos recursos, garantindo que todo o proces
 
 <table>
   <tr>
-    <td colspan="2"><b>Aquisições da 2ª Release</b></td>
+    <td colspan="5"><b>Aquisições da 2ª Release</b></td>
   </tr>
   <tr>
-    <td>ID:</td>
-    <td>Item:</td>
-    <td>Valor(R$):</td>
-    <td>Quantidade:</td>
-    <td>Total:</td>
+    <td>ID</td>
+    <td>Item</td>
+    <td>Valor(R$)</td>
+    <td>Quantidade</td>
+    <td>Total</td>
   </tr>
 </table>
 
