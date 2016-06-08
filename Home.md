@@ -8,7 +8,7 @@
 
 ***
 
-> [[Equipe do Projeto]]
+> ##[[Equipe do Projeto]]
 
 ***
 
