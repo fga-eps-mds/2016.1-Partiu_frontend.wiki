@@ -41,6 +41,10 @@ Etapa de finalização da aquisição dos recursos, garantindo que todo o proces
     <td>Quantidade</td>
     <td>Total</td>
   </tr>
+  <tr>
+    <td>1</td>
+    <td>Energia</td>
+  </tr>
 </table>
 
 ID	Item a ser Adquirido	Necessidade/Finalidade	Valor (R$)	Quantidade	Total (R$)	Fornecedor	Observação
