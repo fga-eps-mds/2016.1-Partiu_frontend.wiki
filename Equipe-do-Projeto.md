@@ -22,7 +22,7 @@
 
 ## Consultores
 
-|Nome                        |E-mail              |GitHub        |
-|:--------------------------:|:-------------------|:-------------|
-|Marcelo Herton Pereira Ferreira |marcelohpf@gmail.com                |"marcelohpf":https://github.com/marcelohpf    |
-|Omar Faria dos Santos Junior    |omarroinuj@gmail.com                |"omarroinuj":https://github.com/omarroinuj    |
+|Nome                            |E-mail              |GitHub        |
+|:------------------------------:|:-------------------|:-------------|
+|Marcelo Herton Pereira Ferreira |marcelohpf@gmail.com|[marcelohpf](https://github.com/marcelohpf)|
+|Omar Faria dos Santos Junior    |omarroinuj@gmail.com|[omarroinuj](https://github.com/omarroinuj)|
