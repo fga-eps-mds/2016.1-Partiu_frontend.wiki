@@ -45,3 +45,5 @@ A documentação e resultados obtidos referente à primeira release do desenvolv
     * Custo R1
 * **Release 2**
     * Custo R2
+
+***
