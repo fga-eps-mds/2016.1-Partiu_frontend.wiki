@@ -4,6 +4,7 @@
 1. <a href="#objetivo">Objetivo.</a>
 1. <a href="#desc">Descrição dos Processos e Procedimentos de Gerenciamento de Aquisições.</a>
 1. <a href="#tab">Tabela de Aquisições</a>
+1. <a href="#tab">Recursos para Aquisição</a>
 
 <a name="objetivo" />
 ### Objetivo
@@ -44,12 +45,19 @@ Etapa de finalização da aquisição dos recursos, garantindo que todo o proces
   <tr>
     <td>1</td>
     <td>Energia</td>
+    <td>142.50</td>
+    <td>2</td>
+    <td>285.00</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Internet</td>
+    <td>111.90</td>
+    <td>2</td>
+    <td>223.80</td>
   </tr>
 </table>
 
-ID	Item a ser Adquirido	Necessidade/Finalidade	Valor (R$)	Quantidade	Total (R$)	Fornecedor	Observação
-1	Notebook Avell	Desenvolvimento	2,199.00	9	19,791.00	Avell	Aquisição fictícia levantado apenas para os dados do projeto
-2	Energia	Desenvolvimento e planejamento	142.50	2	285.00	CEB	Aquisição fictícia levantado apenas para os dados do projeto
-3	Internet	Desenvolvimento e planejamento	111.90	2	223.80	GVT	Aquisição fictícia levantado apenas para os dados do projeto
-3. Recursos para Aquisição
+<a name="tab" /> 
+### Recursos para Aquisição.
 Para cada item registrado na tabela de Decisão de Compra, deve ser contabilizado o custo total e a despesa deve ser dividida entre os membros do projeto.
