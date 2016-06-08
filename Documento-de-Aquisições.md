@@ -31,7 +31,7 @@ Etapa de finalização da aquisição dos recursos, garantindo que todo o proces
 <a name="tab" /> 
 ### Tabela de Aquisições
 
-<table>
+<table align='center'>
   <tr>
     <td colspan="5"><b>Aquisições da 2ª Release</b></td>
   </tr>
