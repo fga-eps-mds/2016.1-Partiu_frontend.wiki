@@ -29,6 +29,7 @@ A documentação e resultados obtidos referente à primeira release do desenvolv
     * [[Sprint 5]]
 * **Monitoramento**
     * [[EVM Agile]]
+    * [[Documento de Aquisições]]
 * **Solução**
     * [link para PlayStore](link)
 * **Encerramento Release 2**
