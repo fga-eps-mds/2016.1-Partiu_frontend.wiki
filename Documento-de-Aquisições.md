@@ -70,6 +70,9 @@ Etapa de finalização da aquisição dos recursos, garantindo que todo o proces
     <td>1</td>
     <td>97.87</td>
   </tr>
+  <tr>
+    <td colspan="-5"><b>Aquisições da 2ª Release</b></td>
+  </tr>
 </table>
 
 <a name="tab" /> 
