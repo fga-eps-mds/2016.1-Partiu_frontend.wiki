@@ -29,7 +29,7 @@ Etapa na qual o responsável pela aquisição fará o acompanhamento e monitoram
 Etapa de finalização da aquisição dos recursos, garantindo que todo o processo de identificação, levantamento de contra propostas, condução e controle foram efetuados de maneira eficaz e o registro da documentação das aquisições na tabela abaixo:
 
 <a name="tab" /> 
-### Tabela de Aquisições.
+### Tabela de Aquisições
 
 <table>
   <tr>
@@ -73,5 +73,5 @@ Etapa de finalização da aquisição dos recursos, garantindo que todo o proces
 </table>
 
 <a name="tab" /> 
-### Recursos para Aquisição.
+### Recursos para Aquisição
 Para cada item registrado na tabela de Decisão de Compra, deve ser contabilizado o custo total e a despesa deve ser dividida entre os membros do projeto.
