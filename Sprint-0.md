@@ -200,6 +200,10 @@
 
 |Pontos positivos|Pontos negativos|A melhorar|
 |------|---------|-------|
-||||
-||||
-||||
+|Integração continua.|Dificuldade em adaptação em novas funcionalidades de duplas.|Arrumar o ambiente.|
+|Erros foram notados.|Problema em estimar pontuações de histórias.|Estudar sobre métodos ágeis.|
+|Experiencia com erros.|Inexperiência sobre compromissos de métodos ágeis.||
+|Melhora na organização e definição.|Falta responsabilidade e comprometimento.||
+|Commits com melhor qualidade.|Nem todos tem o ambiente para o desenvolvimento em Android.||
+||Sem teste no Frontend.||
+||Desatenção.||
