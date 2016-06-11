@@ -175,4 +175,4 @@ O motorista deve aceitar ou recusar a entrada do passageiro na carona.</td>
 
 <a name="codeclimate" />
 ### Nota final Code Climate
-[](http://i.imgur.com/ct83SbT.png)
+![](http://i.imgur.com/ct83SbT.png)
