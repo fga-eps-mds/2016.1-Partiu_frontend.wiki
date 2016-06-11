@@ -201,3 +201,5 @@
 |Pontos positivos|Pontos negativos|A melhorar|
 |------|---------|-------|
 ||||
+||||
+||||
