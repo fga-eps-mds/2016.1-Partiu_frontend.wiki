@@ -4,8 +4,10 @@
 1. <a href="#historias">Histórias planejadas.</a>
 1. <a href="#burn">Burndown.</a>
 1. <a href="#retrospectiva">Retrospectiva</a>
-1. <a href="#codeclimate">Resultado Code Climate</a>
-1. <a href="#cobertura">Cobertura de Testes</a>
+1. <a href="#codeclimate">Resultado Code Climate - Frontend</a>
+1. <a href="#cobertura">Cobertura de Testes - Frontend</a>
+1. <a href="#codeclimate2">Resultado Code Climate - Backend</a>
+1. <a href="#cobertura2">Cobertura de Testes - Backend</a>
 
 <a name="historias" />
 ### Histórias de Usuário
@@ -175,9 +177,15 @@ O motorista deve aceitar ou recusar a entrada do passageiro na carona.</td>
 ||Má organização do repositório.||
 
 <a name="codeclimate" />
-### Nota final Code Climate
+### Nota final Code Climate - Frontend
 ![](http://i.imgur.com/ct83SbT.png)
 
 <a name="cobertura" />
-### Cobertura de Testes
+### Cobertura de Testes - Frontend
 Embora na sprint 1 testes já tenham sido feitos, a configuração da cobertura ainda não estava presente.
+
+<a name="codeclimate2" />
+### Nota final Code Climate - Backend
+
+<a name="cobertura2" />
+### Cobertura de Testes - Backend
