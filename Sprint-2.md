@@ -155,12 +155,12 @@ Salvar o veículo que vai ser utilizado nessa carona.</td>
 
 |História|Data de Conclusão|Pontuação|
 |------|---------|-------|
-|US13|Não concluída|5|
+|US13|04/06|5|
 |TUS01|Não concluída|3|
-|US18|Não concluída|3|
-|US15|Não concluída|3|
-|US17|Não concluída|2|
-|US16|Não concluída|2|
+|US18|04/06|3|
+|US15|03/06|3|
+|US17|04/06|2|
+|US16|04/06|2|
 
 <a name="retrospectiva" />
 ### Retrospectiva
