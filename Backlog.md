@@ -1,7 +1,7 @@
 |Identificador|História|Pontuação|
 |------|---------|-------|
 |US01|Eu, como desenvolvedor, desejo ter integração continua para que meus pull requests sejam inseridos automaticamente na branch de desenvolvimento.|3 pontos.|
-|US02|Eu, como motorista, desejo ser notificado quando alguém entrar na minha carona para que eu saiba quem irá comigo.|5 pontos.|
+|US02|Eu, como motorista, desejo ser notificado quando alguém entrar na minha carona para que eu saiba quem irá comigo.|8 pontos.|
 |US03|Eu, como passageiro, desejo poder me comunicar com o motorista.|21 pontos.|
 |US04|Eu, como desenvolvedor, desejo aumentar a porcentagem de cobertura de testes para assegurar uma maior qualidade do produto.|5 Pontos.|
 |US05|Eu, como desenvolvedor, desejo corrigir o bug que impede que a build do Android falhe ao realizar o login do Facebook.|8 pontos.|
