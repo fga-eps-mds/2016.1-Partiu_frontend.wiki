@@ -4,6 +4,7 @@
 1. <a href="#historias">Histórias planejadas.</a>
 1. <a href="#burn">Burndown.</a>
 1. <a href="#retrospectiva">Retrospectiva</a>
+1. <a href="#codeclimate">Resultado Code Climate</a>
 
 <a name="historias" />
 ### Histórias de Usuário
@@ -171,3 +172,7 @@ O motorista deve aceitar ou recusar a entrada do passageiro na carona.</td>
 ||Integração contínua parou de funcionar.||
 ||Aplicação com grande quantidade de bugs.||
 ||Má organização do repositório.||
+
+<a name="codeclimate" />
+### Nota final Code Climate
+[](http://i.imgur.com/ct83SbT.png)
