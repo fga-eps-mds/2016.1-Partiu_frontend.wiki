@@ -179,7 +179,7 @@ Salvar o veículo que vai ser utilizado nessa carona.</td>
 
 <a name="codeclimate" />
 ### Nota final Code Climate - Frontend
-![](http://i.imgur.com/ct83SbT.png)
+![](http://i.imgur.com/NP3E8pS.png)
 
 <a name="cobertura" />
 ### Cobertura de Testes - Frontend
