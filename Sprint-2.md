@@ -163,9 +163,12 @@ Salvar o veículo que vai ser utilizado nessa carona.</td>
 
 |Pontos positivos|Pontos negativos|A melhorar|
 |------|---------|-------|
-|Pareamento funcionou para uma dupla.|||
-||||
-||||
-||||
-||||
-||||
+|Pareamento funcionou para uma dupla.|Histórias escritas erradas.|Analisar melhor o problema.|
+|Atuação dos coach.|Ambiente ruim para desenvolvimento.|Ser mais rigorosos nos rituais.|
+|Amadurecimento com a metodologia.|Pouco tempo em conjunto.|Planejar melhor os pareamentos.|
+|Maior organização da equipe.|Má planejamento entre os pares.|Utilizar o daily scrum todos os dias.|
+||Sprints de uma semana.||
+||Não respeitar os rituais do scrum.||
+||Daily scrum não está sendo usado.||
+||MDS não está evoluindo como o esperado.||
+||Incoerência das informações passadas à MDS e GPP.||
