@@ -187,7 +187,7 @@ Embora na sprint 1 testes já tenham sido feitos, a configuração da cobertura 
 
 <a name="codeclimate2" />
 ### Nota final Code Climate - Backend
-![](http://i.imgur.com/vBSzFCG.png)
+![](http://i.imgur.com/FVzyxEm.png)
 
 <a name="cobertura2" />
 ### Cobertura de Testes - Backend
