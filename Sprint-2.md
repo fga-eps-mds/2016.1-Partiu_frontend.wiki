@@ -183,7 +183,7 @@ Salvar o veículo que vai ser utilizado nessa carona.</td>
 
 <a name="cobertura" />
 ### Cobertura de Testes - Frontend
-Embora na sprint 1 testes já tenham sido feitos, a configuração da cobertura ainda não estava presente.
+![](http://i.imgur.com/oybdOdU.png)
 
 <a name="codeclimate2" />
 ### Nota final Code Climate - Backend
