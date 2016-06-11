@@ -4,9 +4,10 @@
 1. <a href="#historias">Histórias planejadas.</a>
 1. <a href="#burn">Burndown.</a>
 1. <a href="#retrospectiva">Retrospectiva</a>
-1. <a href="#codeclimate">Resultado Code Climate - Backend</a>
-1. <a href="#cobertura">Resultado Cobertura - Backend</a>
-1. <a href="#codeclimate2">
+1. <a href="#codeclimate">Resultado Code Climate - Frontend</a>
+1. <a href="#cobertura">Cobertura de Testes - Frontend</a>
+1. <a href="#codeclimate2">Resultado Code Climate - Backend</a>
+1. <a href="#cobertura2">Cobertura de Testes - Backend</a>
 
 <a name="historias" />
 ### Histórias de Usuário
