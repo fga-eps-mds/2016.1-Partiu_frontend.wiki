@@ -4,6 +4,9 @@
 1. <a href="#historias">Histórias planejadas.</a>
 1. <a href="#burn">Burndown.</a>
 1. <a href="#retrospectiva">Retrospectiva</a>
+1. <a href="#codeclimate">Resultado Code Climate - Backend</a>
+1. <a href="#cobertura">Resultado Cobertura - Backend</a>
+1. <a href="#codeclimate2">
 
 <a name="historias" />
 ### Histórias de Usuário
@@ -172,3 +175,19 @@ Salvar o veículo que vai ser utilizado nessa carona.</td>
 ||Daily scrum não está sendo usado.||
 ||MDS não está evoluindo como o esperado.||
 ||Incoerência das informações passadas à MDS e GPP.||
+
+<a name="codeclimate" />
+### Nota final Code Climate - Frontend
+![](http://i.imgur.com/ct83SbT.png)
+
+<a name="cobertura" />
+### Cobertura de Testes - Frontend
+Embora na sprint 1 testes já tenham sido feitos, a configuração da cobertura ainda não estava presente.
+
+<a name="codeclimate2" />
+### Nota final Code Climate - Backend
+![](http://i.imgur.com/vBSzFCG.png)
+
+<a name="cobertura2" />
+### Cobertura de Testes - Backend
+![](http://i.imgur.com/swchFjt.png)
