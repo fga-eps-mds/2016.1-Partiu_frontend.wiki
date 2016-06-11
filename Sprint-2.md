@@ -163,4 +163,9 @@ Salvar o veículo que vai ser utilizado nessa carona.</td>
 
 |Pontos positivos|Pontos negativos|A melhorar|
 |------|---------|-------|
+|Pareamento funcionou para uma dupla.|||
+||||
+||||
+||||
+||||
 ||||
