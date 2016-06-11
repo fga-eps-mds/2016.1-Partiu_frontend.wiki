@@ -191,4 +191,4 @@ Embora na sprint 1 testes já tenham sido feitos, a configuração da cobertura 
 
 <a name="cobertura2" />
 ### Cobertura de Testes - Backend
-![](http://i.imgur.com/swchFjt.png)
+![](http://i.imgur.com/HzwSTTo.png)
