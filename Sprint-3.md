@@ -48,6 +48,33 @@ Histórias e Dívidas:
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td colspan="2"><b>US20 - Criar página Home no hospedeiro do Backend.</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Como usuário, desejo que o aplicativo disponibilize uma página que descreva a aplicação, para que eu possa me interessar pelo seu uso.</td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td>
+	Refatoração da página de privacidade, para que utilize uma controller chamada StaticPages ou Pages (ficando assim de acordo com a convenção utilizada pela comunidade Rails).<br>
+Criar a página home no servidor do backend.<br>
+Todos os membros devem achar que a página ficou dentro dos padrões esperados<br>
+    </td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>2 pontos.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Gustavo , Wilton.</td>
+  </tr>
+</table>
+
+
 # 2. Burndown
 
 # 3. Retrospectiva
