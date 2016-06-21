@@ -22,3 +22,16 @@ Histórias e Dívidas:
 # 2. Burndown
 
 # 3. Retrospectiva
+
+|Pontos positivos|Pontos negativos|A melhorar|
+|------|---------|-------|
+|Pareamento funcional.|Membros brigando.|Fazer testes mais bem feitos.|
+|As histórias foram concluidas mais cedo.|Duplas sem parear.|GPP procurar os coachs.|
+|Bug critíco consertado.|Comunicação efetiva.|Buscar melhorar comunicação.|
+|Participação do coach.|Testes quebrados.||
+|Software em produção.|GPP atrasado com suas obrigações.||
+|Reunião mais organizada.|GPP indeciso.||
+||GPP perdido com relação ao projeto.||
+||Membros desmotivados.||
+||Falta de foco.||
+||Falta de responsabilidade com a história.||
