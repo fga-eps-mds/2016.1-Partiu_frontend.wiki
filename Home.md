@@ -31,7 +31,7 @@ A documentação e resultados obtidos referente à primeira release do desenvolv
     * [[EVM Agile]]
     * [[Documento de Aquisições]]
 * **Solução**
-    * [link para PlayStore](link)
+    * [link para PlayStore](https://play.google.com/apps/testing/com.mdsgpp.partiuapp)
 * **Encerramento Release 2**
     * [[Release Notes]]
     * [[Postmortem]]
