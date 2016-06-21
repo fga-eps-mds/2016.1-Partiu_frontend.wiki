@@ -76,7 +76,7 @@ Todos os membros devem achar que a página ficou dentro dos padrões esperados<b
 
 <table>
   <tr>
-    <td colspan="2"><b>03US21 - Disponibilizar para o Frontend somente caronas válidas.</b></td>
+    <td colspan="2"><b>US21 - Disponibilizar para o Frontend somente caronas válidas.</b></td>
   </tr>
   <tr>
     <td>Descrição:</td>
@@ -98,6 +98,31 @@ Deve haver 70% de cobertura em todo o conteúdo do repositório de frontend gera
   <tr>
     <td>Responsáveis:</td>
     <td>Daniel, Gustavo.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="2"><b>US19 - Lançar aplicativo na PlayStore</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Como usuário, desejo que o aplicativo seja disponibilizado na PlayStore para que eu possa o obter de maneira mais fácil em meu celular.</td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td>
+	O aplicativo deve estar, ao final de tudo, disponível na PlayStore.<br>
+O aplicativo deve conter os ícones corretos.<br>
+    </td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>5 pontos.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Sconetto, Eduardo, Vital.</td>
   </tr>
 </table>
 
