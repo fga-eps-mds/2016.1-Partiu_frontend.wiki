@@ -74,6 +74,32 @@ Todos os membros devem achar que a página ficou dentro dos padrões esperados<b
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td colspan="2"><b>03US21 - Disponibilizar para o Frontend somente caronas válidas.</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Como usuário, desejo que seja disponibilizado na lista de caronas somente caronas que ainda não ocorreram e caronas válidas, diminuindo assim o volume de informações apresentadas.</td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td>
+	Na lista de caronas padrão, somente caronas que ainda não ocorreram devem ser mostradas.<br>
+Caso uma carona tenha seu término enquanto um usuário visualiza a lista, não há a necessidade de remoção dessa carona da lista em tempo real.<br>
+Só devem ser mostradas caronas ativas.<br>
+Deve haver 70% de cobertura em todo o conteúdo do repositório de frontend gerado nessa estória, e 100% de cobertura em todo o conteúdo do repositório de backend.<br>
+    </td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>3 pontos.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Daniel, Gustavo.</td>
+  </tr>
+</table>
 
 # 2. Burndown
 
