@@ -29,13 +29,13 @@ Histórias e Dívidas:
   </tr>
   <tr>
     <td>Critérios de Aceitação:</td>
-    <td>A partir da tela de detalhes de uma carona.</br>
-	Deve ser possível entrar na carona escolhida.</br>
-	Não deve ser possível entrar na própria carona.</br>
-	Só deve ser possível entrar em uma carona uma vez.</br>
-	No detalhamento de uma carona, deve ser possível visualizar a lista de passageiros e o motorista. </br>
-	Ao fazer parte de uma carona, deve ser atualizado o número de vagas dessa carona.</br>
-	Não deve ser possível entrar mais pessoas que o limite da carona.</br>
+    <td>A partir da tela de detalhes de uma carona.<br>
+	Deve ser possível entrar na carona escolhida.<br>
+	Não deve ser possível entrar na própria carona.<br>
+	Só deve ser possível entrar em uma carona uma vez.<br>
+	No detalhamento de uma carona, deve ser possível visualizar a lista de passageiros e o motorista. <br>
+	Ao fazer parte de uma carona, deve ser atualizado o número de vagas dessa carona.<br>
+	Não deve ser possível entrar mais pessoas que o limite da carona.<br>
     </td>
   </tr>
   <tr>
