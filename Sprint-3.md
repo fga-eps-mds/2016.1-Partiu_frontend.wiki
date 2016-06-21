@@ -189,6 +189,38 @@ Não deve ser criado um veículo caso a carona não seja válida.
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td colspan="2"><b>DT03 - Visualizar detalhes de uma carona.</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Essa dívida técnica é advinda da história S01US14 - Visualizar detalhes de uma carona.</td>
+  </tr>
+ <tr>
+    <td>Divída:</td>
+    <td>
+	Deve ser possível visualizar detalhes do carro referente aquela carona.
+    </td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td>
+	Deve ser possível visualizar os detalhes do carro referente aquela carona.<br>
+Não deve ser mostrado o id do carro.<br>
+Os detalhes não podem ultrapassar o container de conteúdo da aplicação (criando rolagem na página).<br>
+    </td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>1 ponto.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Wilton, Sconetto.</td>
+  </tr>
+</table>
+
 # 2. Burndown
 
 # 3. Retrospectiva
