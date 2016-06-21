@@ -158,7 +158,36 @@ O aplicativo deve conter os ícones corretos.<br>
   </tr>
 </table>
 
-
+<table>
+  <tr>
+    <td colspan="2"><b>DT02 - Salvar dados no Backend ao criar Carona.</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Essa dívida técnica é advinha da estória S02US16 - Salvar dados no backend ao criar carona.</td>
+  </tr>
+ <tr>
+    <td>Divída:</td>
+    <td>
+	Salvar o veículo que vai ser utilizado nessa carona.
+    </td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td>
+	O frontend deve enviar requisições para o backend num formato entendível (REST).<br>
+Não deve ser criado um veículo caso a carona não seja válida.
+    </td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>1 ponto.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Dylan, Daniel.</td>
+  </tr>
+</table>
 
 # 2. Burndown
 
