@@ -126,6 +126,40 @@ O aplicativo deve conter os ícones corretos.<br>
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td colspan="2"><b>DT01 - Cadastrar Veículos</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Essa dívida técnica é advinda da história S02US18 - Cadastrar Veículos.</td>
+  </tr>
+  <tr>
+    <td>Divída:</td>
+    <td>
+	Deve ser possível remover um veículo do seu perfil.
+    </td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td>
+	Deve ser possível remover um veículo do seu perfil.<br>
+	Não deve ser possível remover veículos de outras pessoas.<br>
+	Caronas em que aquele veículo foi utilizado não devem ser afetadas.<br>
+    </td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>1 ponto.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Arnaud, Vital.</td>
+  </tr>
+</table>
+
+
+
 # 2. Burndown
 
 # 3. Retrospectiva
