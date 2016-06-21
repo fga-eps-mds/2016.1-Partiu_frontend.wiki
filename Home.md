@@ -1,4 +1,4 @@
-<center>![](http://i.imgur.com/BhCb3D1.png)</center>
+[[images/banner.png]]
 
 ***
 > 
