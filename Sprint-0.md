@@ -18,7 +18,12 @@
   </tr>
   <tr>
     <td>Critérios de Aceitação:</td>
-    <td></td>
+    <td>
+      <li>Todos os commits devem automaticamente passar pela integração contínua;</li>
+      <li>Deve ser gerado o deploy automático sempre que a devel for atualizada;</li>
+      <li>Todos os pull requests só podem ser aceitos após verificar se todos os testes estão passando;</li>
+      <li>Todos os pull requests devem ser aceitos automaticamente pela ferramenta de integração contínua se nenhum teste estiver quebrado.</li>
+    </td>
   </tr>
   <tr>
     <td>Pontuação:</td>
@@ -27,6 +32,10 @@
   <tr>
     <td>Responsáveis:</td>
     <td>Vital e Wilton.</td>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Concluído.</td>
   </tr>
 </table>
 
@@ -40,7 +49,9 @@
   </tr>
   <tr>
     <td>Critérios de Aceitação:</td>
-    <td></td>
+    <td>
+      <li>O APK gerado deve funcionar em dispositivos android >= v4.0;</li>
+    </td>
   </tr>
   <tr>
     <td>Pontuação:</td>
@@ -49,6 +60,10 @@
   <tr>
     <td>Responsáveis:</td>
     <td>Miguel e Gustavo.</td>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Concluído.</td>
   </tr>
 </table>
 
@@ -62,7 +77,10 @@
   </tr>
   <tr>
     <td>Critérios de Aceitação:</td>
-    <td></td>
+    <td>
+      <li>A barra de menu lateral não pode desaparecer durante o uso da aplicação;</li>
+      <li>A raíz do problema deve ser identificada e documentada.</li>
+    </td>
   </tr>
   <tr>
     <td>Pontuação:</td>
@@ -71,6 +89,10 @@
   <tr>
     <td>Responsáveis:</td>
     <td>Sconetto.</td>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Concluído.</td>
   </tr>
 </table>
 
@@ -84,7 +106,10 @@
   </tr>
   <tr>
     <td>Critérios de Aceitação:</td>
-    <td></td>
+    <td>
+      <li>A service e factories deve ter sua nota no CodeClimate >= B;</li>
+      <li>Cada service ou factory deve possuir uma única função.</li>
+    </td>
   </tr>
   <tr>
     <td>Pontuação:</td>
@@ -93,6 +118,10 @@
   <tr>
     <td>Responsáveis:</td>
     <td>Dylan e Sconetto.</td>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Concluído.</td>
   </tr>
 </table>
 <table>
@@ -105,7 +134,10 @@
   </tr>
   <tr>
     <td>Critérios de Aceitação:</td>
-    <td></td>
+    <td>
+      <li>A imagem atual do perfil do facebook de quando o usuário se conecta pela primeira vez no aplicativo deve aparecer na aplicação, no seu Perfil;</li>
+      <li>A imagem deve ser persistida no backend.</li>
+    </td>
   </tr>
   <tr>
     <td>Pontuação:</td>
@@ -114,6 +146,10 @@
   <tr>
     <td>Responsáveis:</td>
     <td>Daniel e Miguel.</td>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Concluído.</td>
   </tr>
 </table>
 <table>
@@ -126,7 +162,10 @@
   </tr>
   <tr>
     <td>Critérios de Aceitação:</td>
-    <td></td>
+    <td>
+      <li>O id provido pelo facebook deve ser armazenado no backend;</li>
+      <li>Deve-se conseguir recuperar os usuários no backend através de seu id.</li>
+    </td>
   </tr>
   <tr>
     <td>Pontuação:</td>
@@ -135,6 +174,10 @@
   <tr>
     <td>Responsáveis:</td>
     <td>Arnaud e Eduardo.</td>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Não concluído.</td>
   </tr>
 </table>
 <table>
@@ -147,7 +190,12 @@
   </tr>
   <tr>
     <td>Critérios de Aceitação:</td>
-    <td></td>
+    <td>
+      <li>O karma deve ser configurado no projeto.</li>
+      <li>Deve-se configurar o karma para utilizar o Jasmine como framework de teste.</li>
+      <li>Deve-se configurar o karma para gerar relatórios lcov.</li>
+      <li>Deve-se criar a task 'npm test' que rode os testes do projeto, para facilitar a execução dos testes.</li>
+    </td>
   </tr>
   <tr>
     <td>Pontuação:</td>
@@ -157,26 +205,9 @@
     <td>Responsáveis:</td>
     <td>Dylan e Sconetto.</td>
   </tr>
-</table>
-<table>
   <tr>
-    <td colspan="2"><b>US</b></td>
-  </tr>
-  <tr>
-    <td>Descrição:</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Critérios de Aceitação:</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Pontuação:</td>
-    <td>pontos.</td>
-  </tr>
-  <tr>
-    <td>Responsáveis:</td>
-    <td></td>
+    <td>Status:</td>
+    <td>Concluído.</td>
   </tr>
 </table>
 
