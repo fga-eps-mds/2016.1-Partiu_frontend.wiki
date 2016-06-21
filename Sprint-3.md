@@ -19,6 +19,35 @@ Histórias e Dívidas:
 * [S03DT03 - Visualizar detalhes de uma carona](https://github.com/mdsgpp2016/frontend/issues/52) - 1 ponto
 * [S03US19 - Lançar aplicativo na PlayStore](https://github.com/mdsgpp2016/frontend/issues/48) - 5 pontos
 
+<table>
+  <tr>
+    <td colspan="2"><b>US12 - Entrar em uma carona.</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Eu, como passageiro, desejo entrar em uma carona existente para poder participar da viagem.</td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td>A partir da tela de detalhes de uma carona.</br>
+	Deve ser possível entrar na carona escolhida.</br>
+	Não deve ser possível entrar na própria carona.</br>
+	Só deve ser possível entrar em uma carona uma vez.</br>
+	No detalhamento de uma carona, deve ser possível visualizar a lista de passageiros e o motorista. </br>
+	Ao fazer parte de uma carona, deve ser atualizado o número de vagas dessa carona.</br>
+	Não deve ser possível entrar mais pessoas que o limite da carona.</br>
+    </td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>3 pontos.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Vital, Sconetto e Miguel.</td>
+  </tr>
+</table>
+
 # 2. Burndown
 
 # 3. Retrospectiva
