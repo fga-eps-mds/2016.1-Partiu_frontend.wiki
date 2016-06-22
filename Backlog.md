@@ -1,9 +1,10 @@
+## Planejamento Inicial
+
 |Identificador|História|Pontuação|
 |------|---------|-------|
 |US01|Eu, como desenvolvedor, desejo ter integração continua para que meus pull requests sejam inseridos automaticamente na branch de desenvolvimento.|3 pontos.|
 |US02|Eu, como motorista, desejo ser notificado quando alguém entrar na minha carona para que eu saiba quem irá comigo.|8 pontos.|
 |US03|Eu, como passageiro, desejo poder me comunicar com o motorista.|21 pontos.|
-|US04|Eu, como desenvolvedor, desejo aumentar a porcentagem de cobertura de testes para assegurar uma maior qualidade do produto.|5 Pontos.|
 |US05|Eu, como desenvolvedor, desejo corrigir o bug que impede que a build do Android falhe ao realizar o login do Facebook.|8 pontos.|
 |US06|Eu, como desenvolvedor, desejo corrigir o bug que causa o desaparecimento da barra de menu de forma inesperada. |1 ponto.|
 |US07|Eu, como desenvolvedor, desejo refatorar o service.js para que as factories sejam separadas das services.|2 pontos.|
@@ -11,6 +12,9 @@
 |US09|Eu, como desenvolvedor, desejo conseguir visualizar o perfil do Facebook através do aplicativo.|3 pontos.|
 |US10|Eu, como desenvolvedor, desejo utilizar o id do facebook nos usuários da aplicação para poder fazer as requisições corretamente.|8 pontos.|
 |US11|Eu, como desenvolvedor, desejo configurar o Karma para poder testar o ­frontend.|3 pontos.|
+
+## Histórias adicionadas
+
 |US12|Eu, como passageiro, desejo entrar em uma carona existente para poder participar da viagem.|5 pontos.|
 |US13|Eu, como desenvolvedor, desejo gerar um aplicativo android para poder usar a aplicação em um celular android.|3 pontos.|
 |US14|Eu, como passageiro, desejo visualizar os detalhes de uma carona para obter todas as informações necessárias.|3 pontos.|
