@@ -28,6 +28,8 @@
 |US19|Como usuário, desejo que o aplicativo seja disponibilizado na PlayStore para que eu possa o obter de maneira mais fácil em meu celular.|5 pontos.|
 |US20|Como usuário, desejo que o aplicativo disponibilize uma página que descreva a aplicação, para que eu possa me interessar pelo seu uso.|2 pontos.|
 |US21|Como usuário, desejo que seja disponibilizado na lista de caronas somente caronas que ainda não ocorreram e caronas válidas, diminuindo assim o volume de informações apresentadas.|3 pontos.|
+|US22|Eu, como desenvolvedor, desejo que a aplicação possua uma suíte de teste funcionais (automatizada).|8 pontos.|
+US23|Eu, como desenvolvedor, desejo que a cobertura de testes da aplicação esteja acima de 95%.|5 pontos.|
 
 
 |Identificador|História Técnica|Pontuação|
