@@ -25,6 +25,9 @@
 |US16|Eu, como desenvolvedor, desejo salvar todos os dados disponíveis no servidor ao criar uma nova carona.|2 pontos.|
 |US17|Eu, como passageiro, desejo visualizar os perfis dos motoristas para obter mais informações sobre os mesmos.|2 pontos.|
 |US18|Eu, como motorista, desejo cadastrar meus veículos para utilizá-los posteriormente ao criar uma nova carona.|3 pontos.|
+|US19|Como usuário, desejo que o aplicativo seja disponibilizado na PlayStore para que eu possa o obter de maneira mais fácil em meu celular.|5 pontos.|
+|US20|Como usuário, desejo que o aplicativo disponibilize uma página que descreva a aplicação, para que eu possa me interessar pelo seu uso.|2 pontos.|
+|US21|Como usuário, desejo que seja disponibilizado na lista de caronas somente caronas que ainda não ocorreram e caronas válidas, diminuindo assim o volume de informações apresentadas.|3 pontos.|
 
 
 |Identificador|História Técnica|Pontuação|
