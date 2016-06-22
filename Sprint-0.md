@@ -216,15 +216,15 @@
 
 ![1. Burndown Sprint 0](http://lappis.unb.br/redmine/attachments/download/4175/sprint0.png)
 
-|História|Data de Conclusão|Pontuação|
-|------|---------|-------|
-|US06|18/05|1|
-|US07|19/05|2|
-|US05|21/05|8|
-|US01|21/05|3|
-|US08|21/05|1|
-|US11|21/05|3|
-|US10|Não concluída|8|
+|História|Data de Conclusão|Pontuação|Pontos Queimados|
+|------|---------|-------|-------|
+|US06|18/05|1||
+|US07|19/05|2||
+|US05|21/05|8||
+|US01|21/05|3||
+|US08|21/05|1||
+|US11|21/05|3||
+|US10|Não concluída|8||
 
 <a name="retrospectiva" />
 ### Retrospectiva
