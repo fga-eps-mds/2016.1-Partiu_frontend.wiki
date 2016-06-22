@@ -1,1 +1,179 @@
-Sprint 4
+# Sprint 4 -11/06 à 18/06
+<br>
+
+1. <a href="#historias">Histórias planejadas.</a>
+1. <a href="#burn">Burndown.</a>
+1. <a href="#retrospectiva">Retrospectiva</a>
+1. <a href="#codeclimate">Resultado Code Climate - Frontend</a>
+1. <a href="#cobertura">Cobertura de Testes - Frontend</a>
+1. <a href="#codeclimate2">Resultado Code Climate - Backend</a>
+1. <a href="#cobertura2">Cobertura de Testes - Backend</a>
+
+<a name="historias" />
+### Histórias de Usuário
+
+<table>
+  <tr>
+    <td colspan="2"><b>US10 - Corrigir id do frontend.</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Eu, como desenvolvedor, desejo utilizar o id do facebook nos usuários da aplicação para poder fazer as requisições corretamente.</td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td>Possuir uma relação de equivalência de um id dentro da aplicação com o id do facebook.</td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>2 pontos.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Eduardo e Dylan.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="2"><b>US04 - Realizar testes do frontend.</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Eu, como desenvolvedor, desejo aumentar a porcentagem de cobertura de testes para assegurar uma maior qualidade do produto.</td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td>20% no mínimo de cobertura de testes.</td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>5 pontos.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Miguel e Gustavo.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="2"><b>US13 - Gerar build funcional do android.</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Eu, como desenvolvedor, desejo gerar um aplicativo android para poder usar a aplicação em um celular android.</td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td>Todas as funcionalidades devem estar funcionando corretamente no aplicativo.</td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>3 ponto.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Miguel e Sconetto.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="2"><b>US03 - Agendar caronas.</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Eu, como motorista, desejo poder agendar caronas para não precisar criá-las diariamente.</td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td>A partir do menu principal da aplicação.<br>
+Deve ser possível selecionar os dias e horários nos quais uma carona será criada.<br>
+O motorista pode desativar , editar e excluir as caronas agendadas.</td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>8 pontos.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Arnaud e Daniel.</td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td colspan="2"><b>US14 - Visualizar detalhes de uma carona.</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Eu, como passageiro, desejo visualizar os detalhes de uma carona para obter todas as informações necessárias.</td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td>A partir da tela de pesquisar carona.<br>
+Deverá mostrar todas as informações referentes à carona selecionada.</td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>3 pontos.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Vital e Wilton.</td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td colspan="2"><b>US12 - Entrar em uma carona.</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Eu, como passageiro, desejo entrar em uma carona existente para poder participar da viagem.</td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td>A partir da tela de detalhes de uma carona.<br>
+Deve ser possível entrar na carona escolhida.<br>
+O motorista deve aceitar ou recusar a entrada do passageiro na carona.</td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>5 pontos.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Vital e Wilton.</td>
+  </tr>
+</table>
+<a name="burn" />
+### Burndown
+
+![1. Burndown Sprint 1](http://lappis.unb.br/redmine/attachments/download/4176/sprint1.png)
+
+|História|Data de Conclusão|Pontuação|Pontos Queimados|
+|------|---------|-------|-------|
+|||||
+
+<a name="retrospectiva" />
+### Retrospectiva
+
+|Pontos positivos|Pontos negativos|A melhorar|
+|------|---------|-------|
+||||
+
+<a name="codeclimate" />
+### Nota final Code Climate - Frontend
+![](http://i.imgur.com/ct83SbT.png)
+
+<a name="cobertura" />
+### Cobertura de Testes - Frontend
+Embora na sprint 1 testes já tenham sido feitos, a configuração da cobertura ainda não estava presente.
+
+<a name="codeclimate2" />
+### Nota final Code Climate - Backend
+![](http://i.imgur.com/vBSzFCG.png)
+
+<a name="cobertura2" />
+### Cobertura de Testes - Backend
+![](http://i.imgur.com/swchFjt.png)
