@@ -153,14 +153,14 @@ Salvar o veículo que vai ser utilizado nessa carona.</td>
 
 ![1. Burndown Sprint 0]()
 
-|História|Data de Conclusão|Pontuação|
-|------|---------|-------|
-|US13|04/06|5|
-|TUS01|Não concluída|3|
-|US18|04/06|3|
-|US15|03/06|3|
-|US17|04/06|2|
-|US16|04/06|2|
+|História|Data de Conclusão|Pontuação|Pontos Queimados|
+|------|---------|-------|-------|
+|US13|04/06|5||
+|TUS01|Não concluída|3||
+|US18|04/06|3||
+|US15|03/06|3||
+|US17|04/06|2||
+|US16|04/06|2||
 
 <a name="retrospectiva" />
 ### Retrospectiva
