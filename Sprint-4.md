@@ -131,8 +131,7 @@ Não deve ser possível entrar mais pessoas que o limite da carona.
 |Pontos positivos|Pontos negativos|A melhorar|
 |------|---------|-------|
 |Maior autonomia de MDS|Conflitos internos|Foco na entrega(Entregáveis do Plano de ensino)|
-|Fechamento das histórias|||
-||Falta de Tempo||
+|Fechamento das histórias|Falta de Tempo||
 ||Perca de um membro na sprint (Devido a motivos pessoais)||
 ||Imprevisto do prazo de finalização da última sprint||
 ||Dedicação||
