@@ -37,6 +37,8 @@ A documentação e resultados obtidos referente à primeira release do desenvolv
     * [[Postmortem]]
 * **Apresentação**
     * [PPT Google Drive](link)
+* **Encerramento do Projeto**
+    * [[Relatório de fechamento do Projeto]]
 
 ***
 
