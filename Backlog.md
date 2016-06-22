@@ -32,6 +32,6 @@
 US23|Eu, como desenvolvedor, desejo que a cobertura de testes da aplicação esteja acima de 95%.|5 pontos.|
 
 
-|Identificador|História Técnica|Pontuação|
-|------|---------|-------|
-|TUS01|Eu, como desenvolvedor, desejo obter autorização do Facebook para conseguir mais dados dos usuários.|3 pontos.|
+|Identificador|História Técnica|Pontuação|Situação|
+|------|---------|-------|--|
+|TUS01|Eu, como desenvolvedor, desejo obter autorização do Facebook para conseguir mais dados dos usuários.|3 pontos.|:+1:|
