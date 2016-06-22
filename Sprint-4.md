@@ -1,5 +1,4 @@
 # Sprint 4 -11/06 à 18/06
-<br>
 
 1. <a href="#burn">Burndown.</a>
 1. <a href="#historias">Histórias planejadas.</a>
@@ -14,12 +13,8 @@
 
 [[images/burn4.png]]
 
-|História|Data de Conclusão|Pontuação|Pontos Queimados|
-|------|---------|-------|-------|
-|||||
-
 <a name="historias" />
-### Histórias de Usuário
+### Histórias planejadas
 
 <table>
   <tr>

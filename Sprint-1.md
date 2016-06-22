@@ -1,5 +1,4 @@
 # Sprint 1 - 21/05 à 28/05
-<br>
 
 1. <a href="#burn">Burndown.</a>
 1. <a href="#historias">Histórias planejadas.</a>
@@ -25,7 +24,7 @@
 
 
 <a name="historias" />
-### Histórias de Usuário
+### Histórias planejadas
 
 <table>
   <tr>
