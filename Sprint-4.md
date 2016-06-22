@@ -85,6 +85,42 @@ Quando um motorista aceitar um passageiro na carona, o mesmo deve ser notificado
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td colspan="2"><b>DT04 - Entrar em uma carona.</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Essa dívida técnica é advinda da história S03US12 - Entrar em uma carona.</td>
+  </tr>
+  <tr>
+    <td>Divída:</td>
+    <td>
+	Deve ser possível entrar em uma carona.
+    </td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td>
+	A partir da tela de detalhes de uma carona.<br>
+Deve ser possível entrar na carona escolhida.<br>
+Não deve ser possível entrar na própria carona.<br>
+Só deve ser possível entrar em uma carona uma vez.<br>
+No detalhamento de uma carona, deve ser possível visualizar a lista de passageiros e o motorista.<br>
+Ao fazer parte de uma carona, deve ser atualizado o número de vagas dessa carona.<br>
+Não deve ser possível entrar mais pessoas que o limite da carona.
+    </td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>5 ponto.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Arnaud, Wilton.</td>
+  </tr>
+</table>
+
 <a name="burn" />
 ### Burndown
 
