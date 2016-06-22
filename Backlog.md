@@ -22,7 +22,7 @@
 |Identificador|História|Pontuação|Status|
 |------|---------|-------|----|
 |US04|Eu, como desenvolvedor, desejo aumentar a porcentagem de cobertura de testes para assegurar uma maior qualidade do produto.|5 Pontos.|:white_check_mark:|
-|US12|Eu, como passageiro, desejo entrar em uma carona existente para poder participar da viagem.|5 pontos.|:x:|
+|US12|Eu, como passageiro, desejo entrar em uma carona existente para poder participar da viagem.|5 pontos.|:white_check_mark:|
 |US13|Eu, como desenvolvedor, desejo gerar um aplicativo android para poder usar a aplicação em um celular android.|3 pontos.|:white_check_mark:|
 |US14|Eu, como passageiro, desejo visualizar os detalhes de uma carona para obter todas as informações necessárias.|3 pontos.|:white_check_mark:|
 |US15|Eu, como desenvolvedor, desejo autenticar quem vai poder mecher nos dados do servidor para obter uma melhor segurança dos dados da aplicação.|3 pontos.|:white_check_mark:|
