@@ -40,7 +40,7 @@ Testar o manter veículo.</td>
 
 <table>
   <tr>
-    <td colspan="2"><b>04US23 - Teste unitário em 95%</b></td>
+    <td colspan="2"><b>US23 - Teste unitário em 95%</b></td>
   </tr>
   <tr>
     <td>Descrição:</td>
