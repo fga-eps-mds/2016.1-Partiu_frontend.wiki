@@ -1,7 +1,7 @@
 ## Planejamento Inicial
 
 |Identificador|História|Pontuação|Status|
-|------|---------|-------|----|
+|------|---------|-------|---|
 |US01|Eu, como desenvolvedor, desejo ter integração continua para que meus pull requests sejam inseridos automaticamente na branch de desenvolvimento.|3 pontos.|:white_check_mark:|
 |US02|Eu, como motorista, desejo ser notificado quando alguém entrar na minha carona para que eu saiba quem irá comigo.|8 pontos.|:x:|
 |US03|Eu, como passageiro, desejo poder me comunicar com o motorista.|21 pontos.|:x:|
@@ -33,5 +33,5 @@ US23|Eu, como desenvolvedor, desejo que a cobertura de testes da aplicação est
 
 
 |Identificador|História Técnica|Pontuação|Situação|
-|------|---------|-------|-------|
+|------|---------|-------|---|
 |TUS01|Eu, como desenvolvedor, desejo obter autorização do Facebook para conseguir mais dados dos usuários.|3 pontos.|:white_check_mark:|
