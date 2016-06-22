@@ -1,3 +1,7 @@
+#### Legenda
+:white_check_mark: História dentro do escopo da aplicação.<br>
+:x: História removida do escopo.
+
 ## Planejamento Inicial
 
 |Identificador|História|Pontuação|Status|
