@@ -223,6 +223,10 @@ Os detalhes não podem ultrapassar o container de conteúdo da aplicação (cria
 
 # 2. Burndown
 
+|História|Data de Conclusão|Pontuação|Pontos Queimados|
+|------|---------|-------|-------|
+|||||
+
 # 3. Retrospectiva
 
 |Pontos positivos|Pontos negativos|A melhorar|
