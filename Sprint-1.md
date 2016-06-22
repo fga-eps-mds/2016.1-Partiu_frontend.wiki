@@ -1,13 +1,28 @@
 # Sprint 1 - 21/05 à 28/05
 <br>
 
-1. <a href="#historias">Histórias planejadas.</a>
 1. <a href="#burn">Burndown.</a>
+1. <a href="#historias">Histórias planejadas.</a>
 1. <a href="#retrospectiva">Retrospectiva</a>
 1. <a href="#codeclimate">Resultado Code Climate - Frontend</a>
 1. <a href="#cobertura">Cobertura de Testes - Frontend</a>
 1. <a href="#codeclimate2">Resultado Code Climate - Backend</a>
 1. <a href="#cobertura2">Cobertura de Testes - Backend</a>
+
+<a name="burn" />
+### Burndown
+
+[[images/burn1.png]]
+
+|História|Data de Conclusão|Pontuação|Pontos Queimados|
+|------|---------|-------|-------|
+|US04|28/05|5||
+|US10|28/05|2||
+|US03|Não concluída|8||
+|US12|Não concluída|5||
+|US13|Não concluída|3||
+|US14|Não concluída|3||
+
 
 <a name="historias" />
 ### Histórias de Usuário
@@ -146,19 +161,6 @@ O motorista deve aceitar ou recusar a entrada do passageiro na carona.</td>
     <td>Vital e Wilton.</td>
   </tr>
 </table>
-<a name="burn" />
-### Burndown
-
-![1. Burndown Sprint 1](http://lappis.unb.br/redmine/attachments/download/4176/sprint1.png)
-
-|História|Data de Conclusão|Pontuação|Pontos Queimados|
-|------|---------|-------|-------|
-|US04|28/05|5||
-|US10|28/05|2||
-|US03|Não concluída|8||
-|US12|Não concluída|5||
-|US13|Não concluída|3||
-|US14|Não concluída|3||
 
 <a name="retrospectiva" />
 ### Retrospectiva

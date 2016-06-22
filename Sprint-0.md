@@ -1,9 +1,23 @@
 # Sprint 0 - 14/05 à 21/05
 <br>
 
-1. <a href="#historias">Histórias planejadas.</a>
 1. <a href="#burn">Burndown.</a>
+1. <a href="#historias">Histórias planejadas.</a>
 1. <a href="#retrospectiva">Retrospectiva</a>
+
+<a name="burn" />
+### Burndown
+[[images/burn0.png]]
+
+|História|Data de Conclusão|Pontuação|Pontos Queimados|
+|------|---------|-------|-------|
+|US06|18/05|1||
+|US07|19/05|2||
+|US05|21/05|8||
+|US01|21/05|3||
+|US08|21/05|1||
+|US11|21/05|3||
+|US10|Não concluída|8||
 
 <a name="historias" />
 ### Histórias de Usuário
@@ -210,21 +224,6 @@
     <td>Concluído.</td>
   </tr>
 </table>
-
-<a name="burn" />
-### Burndown
-
-![1. Burndown Sprint 0](http://lappis.unb.br/redmine/attachments/download/4175/sprint0.png)
-
-|História|Data de Conclusão|Pontuação|Pontos Queimados|
-|------|---------|-------|-------|
-|US06|18/05|1||
-|US07|19/05|2||
-|US05|21/05|8||
-|US01|21/05|3||
-|US08|21/05|1||
-|US11|21/05|3||
-|US10|Não concluída|8||
 
 <a name="retrospectiva" />
 ### Retrospectiva

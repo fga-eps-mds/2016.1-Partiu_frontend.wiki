@@ -1,13 +1,22 @@
 # Sprint 4 -11/06 à 18/06
 <br>
 
-1. <a href="#historias">Histórias planejadas.</a>
 1. <a href="#burn">Burndown.</a>
+1. <a href="#historias">Histórias planejadas.</a>
 1. <a href="#retrospectiva">Retrospectiva</a>
 1. <a href="#codeclimate">Resultado Code Climate - Frontend</a>
 1. <a href="#cobertura">Cobertura de Testes - Frontend</a>
 1. <a href="#codeclimate2">Resultado Code Climate - Backend</a>
 1. <a href="#cobertura2">Cobertura de Testes - Backend</a>
+
+<a name="burn" />
+### Burndown
+
+[[images/burn4.png]]
+
+|História|Data de Conclusão|Pontuação|Pontos Queimados|
+|------|---------|-------|-------|
+|||||
 
 <a name="historias" />
 ### Histórias de Usuário
@@ -120,15 +129,6 @@ Não deve ser possível entrar mais pessoas que o limite da carona.
     <td>Arnaud, Wilton.</td>
   </tr>
 </table>
-
-<a name="burn" />
-### Burndown
-
-![1. Burndown Sprint 1](http://lappis.unb.br/redmine/attachments/download/4176/sprint1.png)
-
-|História|Data de Conclusão|Pontuação|Pontos Queimados|
-|------|---------|-------|-------|
-|||||
 
 <a name="retrospectiva" />
 ### Retrospectiva

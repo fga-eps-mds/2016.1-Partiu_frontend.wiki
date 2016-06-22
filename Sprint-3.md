@@ -1,12 +1,17 @@
 # Sprint 3 - 04/06 à 11/06
 
-[1. Histórias Planejadas](https://github.com/mdsgpp2016/frontend/wiki/Sprint-3#1-hist%C3%B3rias-planejadas)
+1. <a href="#burn">Burndown.</a>
+1. <a href="#historias">Histórias planejadas.</a>
+1. <a href="#retrospectiva">Retrospectiva</a>
 
-[2. Burndown](https://github.com/mdsgpp2016/frontend/wiki/Sprint-3#2-burndown)
+<a name="burn" />
+### Burndown
 
-[3. Retrospectiva](https://github.com/mdsgpp2016/frontend/wiki/Sprint-3#3-retrospectiva)
+[[images/burn3.png]]
 
-# 1. Histórias Planejadas
+<a name="historias" />
+### Histórias Planejadas
+
 _Obs: O gerenciamento do projeto está sendo feito essencialmente com a utilização do [ZenHub](https://www.zenhub.io/). Caso você não esteja o utilizando, sua visão das atividades do projeto pode acabar sendo prejudicada. A seguir, será mostrada uma lista das estórias e dívidas da Sprint 3. Para mais informações, é possível acessar a página da atividade, mas é fortemente recomendado a visualização a partir da página [Boards](https://github.com/mdsgpp2016/frontend#boards) (na página de issues do github MarkDown não funciona tão bem)._
 
 Histórias e Dívidas:
@@ -221,13 +226,8 @@ Os detalhes não podem ultrapassar o container de conteúdo da aplicação (cria
   </tr>
 </table>
 
-# 2. Burndown
-
-|História|Data de Conclusão|Pontuação|Pontos Queimados|
-|------|---------|-------|-------|
-|||||
-
-# 3. Retrospectiva
+<a name="retrospectiva" />
+### Retrospectiva
 
 |Pontos positivos|Pontos negativos|A melhorar|
 |------|---------|-------|

@@ -1,13 +1,27 @@
 # Sprint 2 - 28/05 à 04/06
 <br>
 
-1. <a href="#historias">Histórias planejadas.</a>
 1. <a href="#burn">Burndown.</a>
+1. <a href="#historias">Histórias planejadas.</a>
 1. <a href="#retrospectiva">Retrospectiva</a>
 1. <a href="#codeclimate">Resultado Code Climate - Frontend</a>
 1. <a href="#cobertura">Cobertura de Testes - Frontend</a>
 1. <a href="#codeclimate2">Resultado Code Climate - Backend</a>
 1. <a href="#cobertura2">Cobertura de Testes - Backend</a>
+
+<a name="burn" />
+### Burndown
+
+[[images/burn2.png]]
+
+|História|Data de Conclusão|Pontuação|Pontos Queimados|
+|------|---------|-------|-------|
+|US13|04/06|5||
+|TUS01|Não concluída|3||
+|US18|04/06|3||
+|US15|03/06|3||
+|US17|04/06|2||
+|US16|04/06|2||
 
 <a name="historias" />
 ### Histórias de Usuário
@@ -147,20 +161,6 @@ Salvar o veículo que vai ser utilizado nessa carona.</td>
     <td>Dylan e Gustavo.</td>
   </tr>
 </table>
-
-<a name="burn" />
-### Burndown
-
-![1. Burndown Sprint 0]()
-
-|História|Data de Conclusão|Pontuação|Pontos Queimados|
-|------|---------|-------|-------|
-|US13|04/06|5||
-|TUS01|Não concluída|3||
-|US18|04/06|3||
-|US15|03/06|3||
-|US17|04/06|2||
-|US16|04/06|2||
 
 <a name="retrospectiva" />
 ### Retrospectiva
