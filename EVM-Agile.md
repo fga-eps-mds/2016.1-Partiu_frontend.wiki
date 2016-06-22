@@ -4,6 +4,7 @@
 
 [[images/evm.png]]
 
+<small>[Link para a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.1-Partiu_frontend/images/evm.png)</small>
 > Siglas
 - PRP - Pontos Planejados para 2a Release
 - RPC - Pontos Finalizados na sprint
@@ -24,7 +25,6 @@
 ## Dados fixos
 
 [[images/fixos.png]]
-
 > Siglas
 - BAC - Orçamento disponível
 - L - Tamanho do Sprint em dias
