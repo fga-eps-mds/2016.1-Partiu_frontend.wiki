@@ -170,6 +170,7 @@ O motorista deve aceitar ou recusar a entrada do passageiro na carona.</td>
 <a name="codeclimate" />
 ### Nota final Code Climate - Frontend
 ![](http://i.imgur.com/ct83SbT.png)
+
 As classes que feriam os critérios do plano de qualidade foram corrigidas nesta sprint.
 
 <a name="cobertura" />
