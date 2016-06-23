@@ -6,7 +6,7 @@
 
 <a name="burn" />
 ### Burndown
-[[images/burn0.png]]
+[[images/sprint1.png]]
 
 <a name="historias" />
 ### Histórias planejadas
