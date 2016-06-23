@@ -22,3 +22,5 @@ O objetivo desta seção é formalizar e registrar um histórico das decisões q
 * Recebimento dos dados do Facebook somente no final do período de desenvolvimento, sendo que toda a aplicação é baseada nos dados do Facebook.
 
 * Inconsistências com as pontuações, identificadores das histórias, GPP não soube administrar as mudanças de pontuações no início do projeto.
+
+* Decidir utilizar o Zenhub para gerenciar as issues e burndowns se mostrou uma decisão problemática. Pois diminuiu o controle da equipe sobre a atualização das dívidas técnicas das sprints.
