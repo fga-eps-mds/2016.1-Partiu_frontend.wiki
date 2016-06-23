@@ -35,7 +35,9 @@
 |US22|Eu, como desenvolvedor, desejo que a aplicação possua uma suíte de teste funcionais (automatizada).|8 pontos.|:white_check_mark:|
 |US23|Eu, como desenvolvedor, desejo que a cobertura de testes da aplicação esteja acima de 95%.|5 pontos.|:white_check_mark:|
 |US24|Eu, como motorista, desejo poder agendar caronas para não precisar criá-las diariamente.|8 pontos.|:x:|
-
+|US25|Eu, como usuário, desejo que a aplicação possua uma design mais atrativo e intuitivo.|2 pontos.|:white_check_mark:|
+|US26|Eu como, desenvolvedor, desejo ser corrigir os bugs listados no documento de listagem de bugs.|3 pontos.|:white_check_mark:|
+|US27|Eu como, gerente de projeto, desejeo que a Wiki esteja atualizada para refletir o estado atual do projeto.|5 pontos.|:white_check_mark:|
 
 |Identificador|História Técnica|Pontuação|Situação|
 |------|---------|-------|---|
