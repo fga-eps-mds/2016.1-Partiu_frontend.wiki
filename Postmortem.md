@@ -3,9 +3,15 @@ O objetivo desta seção é formalizar e registrar um histórico das decisões q
 
 #### 2. Pontos Positivos
 
-* -
+* A integração continua foi implementada desde a Sprint 0, e junto com uma política de branches sólida, contribuiu para que os problemas de códigos desatualizados e conflitantes não ocorressem mais.
 
-* -
+* A entrega contínua foi implementada com sucesso no Backend desde a Sprint 0, o que removeu todo o trabalho de geração de build a cada atualização no código. Mantendo sempre o servidor no DigitalOcean com as últimas novidades implementadas. 
+
+* A equipe conseguiu o feito notável de testar código JavaScript, incluindo testes funcionais, unitários e de integração.
+
+* A implantação do aplicativo na PlayStore foi realizada com sucesso e o aplicativo já está em fase Alpha, aberto para qualquer um testá-lo: [Partiu!](https://play.google.com/apps/testing/com.mdsgpp.partiuapp)
+
+* A Gerência de Configuração de Software foi o ponto forte da equipe desde o início da release.
 
 #### 3. Pontos Negativos
 
