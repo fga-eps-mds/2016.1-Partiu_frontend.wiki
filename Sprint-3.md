@@ -236,11 +236,15 @@ Os detalhes não podem ultrapassar o container de conteúdo da aplicação (cria
 
 <a name="codeclimate" />
 ### Nota final Code Climate - Frontend
-COLOCAR
+![](http://i.imgur.com/cUmjg3P.png)
+![](http://i.imgur.com/ZKlxqQ3.png)
+![](http://i.imgur.com/vFmddUQ.png)
+![](http://i.imgur.com/rYmcLB9.png)
+![](http://i.imgur.com/nRibtXu.png)
 
 <a name="cobertura" />
 ### Cobertura de Testes - Frontend
-COLOCAR
+![](http://i.imgur.com/GPTCP5B.png)
 
 <a name="codeclimate2" />
 ### Nota final Code Climate - Backend
