@@ -127,3 +127,17 @@ No frontend, não se alcançou a meta de 90% de cobertura do tipo S0, porém, es
 Partiu! foi o primeiro projeto a não desistir da tarefa de testar JavaScript e que conseguiu alcançar uma valor considerável de cobertura. É importante destacar, que não só alcançamos 73% de cobertura em testes unitários, como testamos as principais funcionalidades do software através de testes de integração, algo também inédito em aplicações JavaScript de MDS/GPP.
 
 Esperamos que ao sermos os primeiros a mostrar que é possível testar JavaScript em MDS/GPP, possam vir muitos outros projetos que cheguem ainda mais longe do que nós.
+
+# Considerações finais do projeto
+
+O projeto ficou aquém do idealizado, porém, há algumas possíveis razões para isso:
+
+* Má escolha da tecnologia utilizada: ninguém conhecia a tecnologia Ionic, e a mesma mostrou-se pouco sólida.
+* Falta de comprometimento por alguns membros no desenvolvimento
+* Falta de ambiente adequado para pareamento
+
+No entanto, ao ser a primeira equipe de GPP/MDS a trabalhar com dados abertos não providos pelo governo, e num segmento cheio de oportunidades e que carecia de uma solução de código aberto, enaltecesse a coragem da equipe em arriscar (o que inclui a escolha de uma tecnologia pouco sólida), que não pode ser desprezada.
+
+A equipe sempre trabalhou em conjunto para enfrentar todas as barreiras e não deixar que conflitos internos fossem externalizados. A inovação foi o principal combustível da equipe, e todo o conhecimento obtido, além da entrega de um código livre que pode continuar a evoluir e tornar-se uma solução real e competitiva para o segmento de mobilidade urbana, mostram que a equipe saiu vitoriosa nessa épica batalha que durou cerca de 4 meses.
+
+Tudo será aproveitado, a glória e o ônus!
