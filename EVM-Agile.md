@@ -2,9 +2,9 @@
 
 ## EVM
 
-[[images/evm.png]]
+[[images/evmagile.png]]
 
-<small>[Link para a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.1-Partiu_frontend/images/evm.png)</small>
+<small>[Link para a imagem](https://github.com/fga-gpp-mds/2016.1-Partiu_frontend/wiki/images/evmagile.png)</small>
 
 **Siglas:**
 - PRP - Pontos Planejados para 2a Release
