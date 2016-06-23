@@ -60,3 +60,27 @@ A princípio, havia-se a ideia de que a experiência adquirida durante a primeir
 Com a diminuição do escopo e foco na entrega mínima do que mais agregava valor ao usuário, pensou-se que não haveria mais problemas para o progresso do desenvolvimento do projeto.
 
 É importante relatar que o problema do login do Facebook no aplicativo gerado para Android foi apenas resolvido na Sprint 2, o que colaborou para a diminuição do escopo.
+
+## Gerência de Configuração de Software
+
+A GCS(Gerência de Configuração de Software) foi o ponto forte da segunda release. Desde a primeira sprint houve uma preocupação constante em deixar a baseline sempre atualizada, e evitar conflitos em PRs(_Pull Requests_).
+
+A implementação do build deploy automatizado no Backend foi um passo importante para que não se desperdiçasse tempo atualizando o servidor, e integrado a Integração Contínua, fez com que tivéssemos um ambiente real de Entrega Contínua.
+
+A CI(_Continuos Integration_) no backend e frontend foi um dos pontos sugeridos ao fim da Release 1, para evitar que problemas de baseline desatualizada e conflitos entre branches fossem sanados. No entanto, embora tenha-se conseguido implementar a CI logo na Sprint 1, percebeu-se o lado negativo: só funciona em uma equipe madura que tenha compromisso total com a qualidade do Software.
+
+Percebeu-se que com a CI provocou os seguintes problemas:
+* Integrado código de baixa qualidade
+* Integrado código comentado
+* Integrado múltiplos commits que não faziam nada de efetivo (poderiam ser juntados em apenas 1 commit)
+* Integrado commits que desfaziam outros commits
+
+A imposição de regras fortes de teste na Sprint 4, que impediam que commits reduzissem o nível de testes ou ficassem abaixo do nível permitido (90%) para que o PR fosse integrado automaticamente na baseline não se mostrou efetiva para sanar os problemas mencionados acima. Talvez, apenas com a utilização profunda do TDD, poderia-se sanar os problemas mencionados. Porém, o TDD, assim como a CI não são recomendadas para equipes imaturas e com pouca experiência.
+
+Para facilitar a alteração do ambiente de desenvolvimento para ambiente de produção e desenvolvimento, no frontend, foi criado duas bower task que automaticamente realizava a troca de configurações da aplicação:
+* **bower dev:** configura a aplicação para ambiente de desenvolvimento, utilizando o backend local.
+* **bower prod:** configura a aplicação para ambiente de produção, utilizando o backend hospedado no DigitalOcean.
+
+Essa necessidade apareceu quando percebemos que a medida que a aplicação evoluía, tornava-se mais difícil alterar manualmente o link para o backend. Porém, até o final da sprint, havia ainda integrante que não sabia o correto funcionamento da aplicação, mesmo o README estando sempre atualizado.
+
+O README foi constantemente atualizado para permitir que qualquer pessoas com o mínimo de conhecimento Linux, conseguisse rodar a aplicação e configurá-la. Também foi linkado badges informativos sobre o status do projeto no README.
