@@ -3,6 +3,10 @@
 1. <a href="#burn">Burndown.</a>
 1. <a href="#historias">Histórias planejadas.</a>
 1. <a href="#retrospectiva">Retrospectiva</a>
+1. <a href="#codeclimate">Resultado Code Climate - Frontend</a>
+1. <a href="#cobertura">Cobertura de Testes - Frontend</a>
+1. <a href="#codeclimate2">Resultado Code Climate - Backend</a>
+1. <a href="#cobertura2">Cobertura de Testes - Backend</a>
 
 <a name="burn" />
 ### Burndown
@@ -226,3 +230,20 @@
 |Commits com melhor qualidade.|Nem todos tem o ambiente para o desenvolvimento em Android.||
 ||Sem teste no Frontend.||
 ||Desatenção.||
+
+
+<a name="codeclimate" />
+### Nota final Code Climate - Frontend
+COLOCAR
+
+<a name="cobertura" />
+### Cobertura de Testes - Frontend
+A Sprint0 não conteve testes no frontend.
+
+<a name="codeclimate2" />
+### Nota final Code Climate - Backend
+COLOCAR
+
+<a name="cobertura2" />
+### Cobertura de Testes - Backend
+![](http://i.imgur.com/RBPK28T.png)
