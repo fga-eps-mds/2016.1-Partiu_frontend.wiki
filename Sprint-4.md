@@ -145,11 +145,11 @@ Não deve ser possível entrar mais pessoas que o limite da carona.
 
 <a name="cobertura" />
 ### Cobertura de Testes - Frontend
-
+[[images/sprint04frontend.png]]
 <a name="codeclimate2" />
 ### Nota final Code Climate - Backend
 ![]()
 
 <a name="cobertura2" />
 ### Cobertura de Testes - Backend
-![]()
+[[images/sprint04backend.png]]
