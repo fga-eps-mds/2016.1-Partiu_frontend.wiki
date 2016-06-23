@@ -14,3 +14,5 @@ O objetivo desta seção é formalizar e registrar um histórico das decisões q
 * Demora para deixar funcional a build no Android, como o Partiu é uma aplicação mobile híbrida, não é tão simples deixá-lo funcional como em uma aplicação nativa.
 
 * Recebimento dos dados do Facebook somente no final do período de desenvolvimento, sendo que toda a aplicação é baseada nos dados do Facebook.
+
+* Inconsistências com as pontuações, identificadores das histórias, GPP não soube administrar as mudanças de pontuações no início do projeto.
