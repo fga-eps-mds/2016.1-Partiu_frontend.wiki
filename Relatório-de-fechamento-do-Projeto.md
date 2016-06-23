@@ -38,6 +38,14 @@ O escopo planejado não foi concluído em sua totalidade. Embora tenham sido des
 * **Fim:** 23/06/2016  
 * **Custo:** R$ 8.112,63
 
+A segunda release mostrou que embora a equipe tenha se destacado em GCS(Gerência de Configuração de Software), isso não foi o bastante para garantir um desenvolvimento tranquilo e constante. Concluiu-se que a utilização de Metodologias Ágeis deve vir acompanhada de uma equipe madura, capaz de reagir bem as mudanças, e que seja composta de membros multidisciplinares - características difíceis de serem adquiridas logo de início.
+
+Novamente o problema com o ambiente de produção persistiu na hora de gerar a aplicação Android, porém conseguiu-se alcançar uma solução, embora um pouco tardia. E ao fim desse problema foi implantado a aplicação em fase Alpha na PlayStore.
+
+Foi notado também uma falta de comprometimento de alguns membros, que aparentaram ainda não ter conhecimentos básicos sobre o funcionamento da aplicação, o que evidência a falta de transferência de conhecimento ou falta de interesse, ou, o que seria pior: a não contribuição no desenvolvimento.
+
+Abaixo destacamos tópicos relevantes da release 2.
+
 ## Equipe e Comunicação
 
 A equipe não teve uma integração tão grande na segunda release. Embora esse tenha sido o ponto forte na release 1, a falta de evolução e entrega de valor para o cliente, impactou negativamente a equipe, aumentando progressivamente os atritos entre a equipe a partir da Sprint 3, em que houve um principio de briga entre dois membros de MDS.
@@ -87,7 +95,7 @@ Para facilitar a alteração do ambiente de desenvolvimento para ambiente de pro
 * **bower dev:** configura a aplicação para ambiente de desenvolvimento, utilizando o backend local.
 * **bower prod:** configura a aplicação para ambiente de produção, utilizando o backend hospedado no DigitalOcean.
 
-Essa necessidade apareceu quando percebemos que a medida que a aplicação evoluía, tornava-se mais difícil alterar manualmente o link para o backend. Porém, até o final da sprint, havia ainda integrante que não sabia o correto funcionamento da aplicação, mesmo o README estando sempre atualizado.
+Essa necessidade apareceu quando percebemos que a medida que a aplicação evoluía, tornava-se mais difícil alterar manualmente o link para o backend. Porém, até o final da release, havia ainda integrante que não sabia o correto funcionamento da aplicação, mesmo o README estando sempre atualizado.
 
 ### README
 
@@ -106,7 +114,16 @@ Embora não tenha sido viável a criação de scripts para o deploy automático 
 
 ## Testes e Qualidade
 
-A equipe se preocupou bastante com testes e qualidade do software, realizando o tracking a cada sprint, e tentando refatorar sempre que necessário o código para que as metas de qualdiade definidas no inicio do projeto fossem cumpridas. O que foi alcançado com êxito e acima do esperado.
+A equipe se preocupou bastante com testes e qualidade do software, realizando o tracking a cada sprint, e tentando refatorar sempre que necessário o código para que as metas de qualidade definidas no inicio do projeto fossem cumpridas. O que foi alcançado com êxito e acima do esperado.
 
-Em relação aos testes, desde a Release 1, conseguiu-se alcançar mais de 90% de cobertura de teste dpo tipo S0 no backend, e ao final da Release 2, conseguiu-se alcançar a marca de 99% de cobertura S0. Entendemos que a cobertura do tipo S0 não é a mais adequada e não garante que nosso software está livre de falhas. Porém, já é uma sinalização de que a equipe está comprometida a continuar melhorando e aperfeiçoando os testes dos produtos que desenvolve.
+## Backend
 
+Em relação aos testes, desde a Release 1, conseguiu-se alcançar mais de 90% de cobertura de teste do tipo S0 no backend, e ao final da Release 2, conseguiu-se alcançar a marca de 99% de cobertura S0. Entendemos que a cobertura do tipo S0 não é a mais adequada e não garante que nosso software está livre de falhas. Porém, já é uma sinalização de que a equipe está comprometida a continuar melhorando e aperfeiçoando os testes dos produtos que desenvolve.
+
+## Frontend
+
+No frontend, não se alcançou a meta de 90% de cobertura do tipo S0, porém, essa dificuldade é inerente ao JavaScript e ao AngularJS/Ionic, que tornam a tarefa de testar muito mais custosa e complicada. Entendemos que 73% de cobertura do tipo S0 no frontend é uma marca louvável pelo retrospecto dos outros projetos de GPP/MDS que também utilizavam JavaScript.
+
+Partiu! foi o primeiro projeto a não desistir da tarefa de testar JavaScript e que conseguiu alcançar uma valor considerável de cobertura. É importante destacar, que não só alcançamos 73% de cobertura em testes unitários, como testamos as principais funcionalidades do software através de testes de integração, algo também inédito em aplicações JavaScript de MDS/GPP.
+
+Esperamos que ao sermos os primeiros a mostrar que é possível testar JavaScript em MDS/GPP, possam vir muitos outros projetos que cheguem ainda mais longe do que nós.
