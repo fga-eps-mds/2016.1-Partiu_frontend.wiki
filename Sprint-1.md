@@ -180,6 +180,8 @@ Embora na sprint 1 testes já tenham sido feitos, a configuração da cobertura 
 ### Nota final Code Climate - Backend
 ![](http://i.imgur.com/vBSzFCG.png)
 
+Nenhuma classe feriu os critérios estabelecidos no plano de qualidade.
+
 <a name="cobertura2" />
 ### Cobertura de Testes - Backend
 ![](http://i.imgur.com/swchFjt.png)
