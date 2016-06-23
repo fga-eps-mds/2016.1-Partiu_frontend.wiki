@@ -12,6 +12,12 @@ Para a concretização desses objetivos, foram planejados duas Releases, uma uti
 * **Fim:** 14/05/2016  
 * **Custo:** R$ 29.529,76
 
+## Equipe e Comunicação
+
+A equipe teve uma excelente dinâmica de trabalho durante toda a release, não havendo nenhum conflito relatado. A comunicação embora tenha tido um pequeno problema no inicio do projeto, quando ainda não se havia estabelecido uma política sólida de comunicação, foi sanada completamente após a política de comunicação ser estabelecida.
+
+A integração entre a equipe e comunicação foi o ponto forte de toda a release e fundamental para que a mesma evoluísse.
+
 ## Escopo
 
 - Login com Facebook
