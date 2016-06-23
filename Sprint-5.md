@@ -129,7 +129,7 @@ Não deve ser possível entrar mais pessoas que o limite da carona.
 
 <table>
   <tr>
-    <td colspan="2"><b>US26 - Revisar documentação e apresentação.</b></td>
+    <td colspan="2"><b>US27 - Revisar documentação e apresentação.</b></td>
   </tr>
   <tr>
     <td>Descrição:</td>
