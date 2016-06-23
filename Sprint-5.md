@@ -47,10 +47,16 @@ Padronizar os botões.</td>
   </tr>
   <tr>
     <td>Descrição:</td>
-    <td>Eu, como desenvolvedor, desejo que a cobertura de testes da aplicação esteja acima de 90%.
+    <td>Dívida técnica relacionada a história S04US23 - Teste unitário 95%.
     </td>
   </tr>
   <tr>
+ <tr>
+    <td>Divída:</td>
+    <td>
+	Cobertura deve estar em 90%.
+    </td>
+  </tr>
     <td>Critérios de Aceitação:</td>
     <td>Testar todas as funcionalidades das sprints 0, 1, 2, 3 e 4.</td>
   </tr>
