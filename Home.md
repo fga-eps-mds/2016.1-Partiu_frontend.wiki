@@ -33,7 +33,7 @@ A documentação e resultados obtidos referente à primeira release do desenvolv
     * [[Relatório de fechamento do Projeto]]
 
 
-## Custo do Projeto
+## Custos do Projeto
 * **Release 1**
     * R$ 29.529,76
 * **Release 2**
