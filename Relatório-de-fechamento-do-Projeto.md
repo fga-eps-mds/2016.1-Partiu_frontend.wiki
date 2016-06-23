@@ -2,9 +2,9 @@
 * **Fim:** 23/06/2016  
 * **Custo:** R$ 37.642,39
 
-O projeto Partiu! teve como objetivo a criação de um aplicativo de código livre que permitisse amigos em comum criarem caronas entre si. A obrigatoriedade de cadastro no Facebook foi pensada como forma de garantir a segurança dos utilizados da carona, já que esse foi identificado como uma das maiores preocupações para quem participa de uma carona.
+O projeto Partiu! teve como objetivo a criação de um aplicativo de código livre que permitisse amigos em comum criarem caronas entre si. A obrigatoriedade de cadastro no Facebook foi pensada como forma de garantir a segurança dos utilizadores da carona, já que essa foi identificado como uma das maiores preocupações para quem participa de uma carona.
 
-Para a concretização desses objetivos, foram planejados duas Releases, uma utilizando metodologias tradicionais de gerenciamento e desenvolvimento de software: RUP (R_ational Unified Process_) e PMBOK (_Project Management Body of Knowledge_); e a outra utilizando metodologias adaptativas: SCRUM e XP (_Extreme Programing_).
+Para a concretização desses objetivos, foram planejados duas Releases, uma utilizando metodologias tradicionais de gerenciamento e desenvolvimento de software: RUP (_Rational Unified Process_) e PMBOK (_Project Management Body of Knowledge_); e a outra utilizando metodologias adaptativas: SCRUM e XP (_Extreme Programing_).
 
 # Resumo da Primeira Release
 
@@ -38,9 +38,25 @@ O escopo planejado não foi concluído em sua totalidade. Embora tenham sido des
 * **Fim:** 23/06/2016  
 * **Custo:** R$ 8.112,63
 
+## Equipe e Comunicação
+
+A equipe não teve uma integração tão grande na segunda release. Embora esse tenha sido o ponto forte na release 1, a falta de evolução e entrega de valor para o cliente, impactou negativamente a equipe, aumentando progressivamente os atritos entre a equipe a partir da Sprint 3, em que houve um principio de briga entre dois membros de MDS.
+
+Além do princípio de briga, o descomprometimento de alguns membros de MDS, e falta de conhecimentos que deveriam ter sido adquiridos da primeira release, deixou alguns membros de GPP completamente descrentes da capacidade do time em concluir o projeto.
+
+Apesar de tudo, a comunicação entre a equipe nunca foi abandona por ninguém, e sempre houve respeitos entre os membros, o que evitou que problemas maiores ocorressem.
+
 ## Escopo
 
 - Entrar em Carona
 - Manter Veículo (Criar e Editar)
 
-O escopo da segunda release foi alterado durante o andamento do projeto, o que pode ser visto com mais detalhes no [[Backlog]] do projeto
+O escopo da segunda release foi alterado durante o andamento do projeto, o que pode ser visto com mais detalhes no [[Backlog]].
+
+O escopo precisou ser alterado pois percebeu-se que não seria possível entregar tudo o que foi planejado inicialmente dentro do prazo (que não poderia ser alterado).
+
+A princípio, havia-se a ideia de que a experiência adquirida durante a primeira release possibilitaria ao time a capacidade de concluir histórias mais complexas na segunda release, mas notou-se que a evolução da equipe não foi satisfatório, e que as mesmas dificuldades referentes as tecnologias utilizadas continuavam a persistir.
+
+Com a diminuição do escopo e foco na entrega mínima do que mais agregava valor ao usuário, pensou-se que não haveria mais problemas para o progresso do desenvolvimento do projeto.
+
+É importante relatar que o problema do login do Facebook no aplicativo gerado para Android foi apenas resolvido na Sprint 2, o que colaborou para a diminuição do escopo.
