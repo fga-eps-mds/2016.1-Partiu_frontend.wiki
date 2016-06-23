@@ -25,7 +25,7 @@ A documentação e resultados obtidos referente à primeira release do desenvolv
 * **Solução**
     * [link para PlayStore](https://play.google.com/apps/testing/com.mdsgpp.partiuapp)
 * **Encerramento Release 2**
-    * [[Release Notes]]
+    * [[[Notas de Release](https://github.com/fga-gpp-mds/2016.1-Partiu_frontend/releases)]]
     * [[Postmortem]]
 * **Apresentação**
     * [PPT Google Drive](link)
