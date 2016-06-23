@@ -12,6 +12,12 @@ Para a concretização desses objetivos, foram planejados duas Releases, uma uti
 * **Fim:** 14/05/2016  
 * **Custo:** R$ 29.529,76
 
+A primeira release mostrou que é importante haver uma boa integração entre a equipe para que sejam superados os desafios de um projeto de Software. Embora a equipe tenha escolhido uma tecnologia que não conhecesse (o Ionic/AngularJS), foi através do bom relacionamento e ajuda mútua que esse obstáculo foi sendo superado.
+
+No entanto, a falta de preocupação com o ambiente de produção foi um erro que prejudicou o produto final da release, e que contribuiu para a não-entrega de um produto pronto para uso.
+
+Abaixo destacamos tópicos relevantes da release 1.
+
 ## Equipe e Comunicação
 
 A equipe teve uma excelente dinâmica de trabalho durante toda a release, não havendo nenhum conflito relatado. A comunicação embora tenha tido um pequeno problema no inicio do projeto, quando ainda não se havia estabelecido uma política sólida de comunicação, foi sanada completamente após a política de comunicação ser estabelecida.
