@@ -7,13 +7,13 @@
 |Identificador|História|Pontuação|Status|
 |------|---------|-------|---|
 |US01|Eu, como desenvolvedor, desejo ter integração continua para que meus pull requests sejam inseridos automaticamente na branch de desenvolvimento.|3 pontos.|:white_check_mark:|
-|US02|Eu, como motorista, desejo ser notificado quando alguém entrar na minha carona para que eu saiba quem irá comigo.|8 pontos.|:x:|
+|US02|Eu, como motorista, desejo ser notificado quando alguém entrar na minha carona para que eu saiba quem irá comigo.|8 pontos.|:white_check_mark:|
 |US03|Eu, como passageiro, desejo poder me comunicar com o motorista.|21 pontos.|:x:|
 |US05|Eu, como desenvolvedor, desejo corrigir o bug que impede que a build do Android falhe ao realizar o login do Facebook.|8 pontos.|:white_check_mark:|
 |US06|Eu, como desenvolvedor, desejo corrigir o bug que causa o desaparecimento da barra de menu de forma inesperada. |1 ponto.|:white_check_mark:|
 |US07|Eu, como desenvolvedor, desejo refatorar o service.js para que as factories sejam separadas das services.|2 pontos.|:white_check_mark:|
 |US08|Eu, como desenvolvedor, desejo conseguir gravar a imagem do Facebook no servidor. |1 ponto.|:white_check_mark:|
-|US09|Eu, como desenvolvedor, desejo conseguir visualizar o perfil do Facebook através do aplicativo.|3 pontos.|:white_check_mark:|
+|US09|Eu, como desenvolvedor, desejo conseguir visualizar o perfil do Facebook através do aplicativo.|3 pontos.|:x:|
 |US10|Eu, como desenvolvedor, desejo utilizar o id do facebook nos usuários da aplicação para poder fazer as requisições corretamente.|8 pontos.|:white_check_mark:|
 |US11|Eu, como desenvolvedor, desejo configurar o Karma para poder testar o ­frontend.|3 pontos.|:white_check_mark:|
 
@@ -33,7 +33,8 @@
 |US20|Como usuário, desejo que o aplicativo disponibilize uma página que descreva a aplicação, para que eu possa me interessar pelo seu uso.|2 pontos.|:white_check_mark:|
 |US21|Como usuário, desejo que seja disponibilizado na lista de caronas somente caronas que ainda não ocorreram e caronas válidas, diminuindo assim o volume de informações apresentadas.|3 pontos.|:white_check_mark:|
 |US22|Eu, como desenvolvedor, desejo que a aplicação possua uma suíte de teste funcionais (automatizada).|8 pontos.|:white_check_mark:|
-US23|Eu, como desenvolvedor, desejo que a cobertura de testes da aplicação esteja acima de 95%.|5 pontos.|:white_check_mark:|
+|US23|Eu, como desenvolvedor, desejo que a cobertura de testes da aplicação esteja acima de 95%.|5 pontos.|:white_check_mark:|
+|US24|Eu, como motorista, desejo poder agendar caronas para não precisar criá-las diariamente.|8 pontos.|:x:|
 
 
 |Identificador|História Técnica|Pontuação|Situação|
