@@ -39,4 +39,4 @@ A documentação e resultados obtidos referente à primeira release do desenvolv
 * **Release 2**
     * R$ 8.112,63
 * **Custo Total**
-    * R$ 37.642,39
+    * **R$ 37.642,39**
