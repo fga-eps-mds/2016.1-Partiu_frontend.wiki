@@ -7,7 +7,7 @@
 |Identificador|História|Pontuação|Status|
 |------|---------|-------|---|
 |US01|Eu, como desenvolvedor, desejo ter integração continua para que meus pull requests sejam inseridos automaticamente na branch de desenvolvimento.|3 pontos.|:white_check_mark:|
-|US02|Eu, como motorista, desejo ser notificado quando alguém entrar na minha carona para que eu saiba quem irá comigo.|8 pontos.|:white_check_mark:|
+|US02|Eu, como motorista, desejo ser notificado quando alguém entrar na minha carona para que eu saiba quem irá comigo.|5 pontos.|:white_check_mark:|
 |US03|Eu, como passageiro, desejo poder me comunicar com o motorista.|21 pontos.|:x:|
 |US05|Eu, como desenvolvedor, desejo corrigir o bug que impede que a build do Android falhe ao realizar o login do Facebook.|8 pontos.|:white_check_mark:|
 |US06|Eu, como desenvolvedor, desejo corrigir o bug que causa o desaparecimento da barra de menu de forma inesperada. |1 ponto.|:white_check_mark:|
