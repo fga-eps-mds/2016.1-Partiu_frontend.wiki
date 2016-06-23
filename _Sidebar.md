@@ -13,3 +13,7 @@
 * **[[Postmortem]]**
 * **[Notas de Release](https://github.com/fga-gpp-mds/2016.1-Partiu_frontend/releases)**
 * **[[Relatório de fechamento do Projeto]]**
+
+***
+
+* [Release 1](http://lappis.unb.br/redmine/projects/grupo-22/wiki)
