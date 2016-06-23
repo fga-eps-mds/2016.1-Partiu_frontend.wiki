@@ -65,7 +65,7 @@ O escopo precisou ser alterado pois percebeu-se que não seria possível entrega
 
 A princípio, havia-se a ideia de que a experiência adquirida durante a primeira release possibilitaria ao time a capacidade de concluir histórias mais complexas na segunda release, mas notou-se que a evolução da equipe não foi satisfatório, e que as mesmas dificuldades referentes as tecnologias utilizadas continuavam a persistir.
 
-Com a diminuição do escopo e foco na entrega mínima do que mais agregava valor ao usuário, pensou-se que não haveria mais problemas para o progresso do desenvolvimento do projeto.
+Com a diminuição do escopo e foco na entrega mínima do que mais agregava valor ao usuário, pensou-se que não haveria mais problemas para o progresso do desenvolvimento do projeto. O que não foi totalmente verdade, mas ao menos, conseguiu-se entregar o escopo que foi re-planejado.
 
 É importante relatar que o problema do login do Facebook no aplicativo gerado para Android foi apenas resolvido na Sprint 2, o que colaborou para a diminuição do escopo.
 
