@@ -13,16 +13,6 @@
 
 [[images/burn1.png]]
 
-|História|Data de Conclusão|Pontuação|Pontos Queimados|
-|------|---------|-------|-------|
-|US04|28/05|5||
-|US10|28/05|2||
-|US03|Não concluída|8||
-|US12|Não concluída|5||
-|US13|Não concluída|3||
-|US14|Não concluída|3||
-
-
 <a name="historias" />
 ### Histórias planejadas
 
