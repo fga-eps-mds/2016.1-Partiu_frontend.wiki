@@ -11,4 +11,5 @@
     * [[Sprint 4]]
     * [[Sprint 5]]
 * **[[Postmortem]]**
+* **[Notas de Release](https://github.com/fga-gpp-mds/2016.1-Partiu_frontend/releases)
 * **[[Relatório de fechamento do Projeto]]**
