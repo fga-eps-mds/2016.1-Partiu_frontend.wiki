@@ -11,7 +11,7 @@
 <a name="burn" />
 ### Burndown
 
-
+[[images/sprint0.png]]
 <a name="historias" />
 ### Histórias planejadas
 
