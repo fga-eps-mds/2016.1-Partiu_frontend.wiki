@@ -50,7 +50,6 @@ Padronizar os botões.</td>
     <td>Dívida técnica relacionada a história S04US23 - Teste unitário 95%.
     </td>
   </tr>
-  <tr>
  <tr>
     <td>Divída:</td>
     <td>
@@ -103,7 +102,7 @@ Padronizar os botões.</td>
   <tr>
     <td>Divída:</td>
     <td>
-	Deve ser possível entrar em uma carona.
+	Deve ser possível ver a fotos dos usuários dentro da carona.
     </td>
   </tr>
   <tr>
