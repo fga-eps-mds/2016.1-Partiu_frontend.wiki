@@ -39,3 +39,8 @@ O escopo planejado não foi concluído em sua totalidade. Embora tenham sido des
 * **Custo:** R$ 8.112,63
 
 ## Escopo
+
+- Entrar em Carona
+- Manter Veículo (Criar e Editar)
+
+O escopo da segunda release foi alterado durante o andamento do projeto, o que pode ser visto com mais detalhes no [[Backlog]] do projeto
