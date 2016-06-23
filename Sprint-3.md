@@ -242,6 +242,8 @@ Os detalhes não podem ultrapassar o container de conteúdo da aplicação (cria
 ![](http://i.imgur.com/rYmcLB9.png)
 ![](http://i.imgur.com/nRibtXu.png)
 
+Algumas classes não atingiram os critérios definidos no plano de qualidade, principalmente pelas métricas de BugRisk e de duplicação. Nenhuma métrica apresentou alta complexidade ciclomática.
+
 <a name="cobertura" />
 ### Cobertura de Testes - Frontend
 ![](http://i.imgur.com/GPTCP5B.png)
