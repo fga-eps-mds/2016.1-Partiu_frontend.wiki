@@ -174,7 +174,12 @@ Salvar o veículo que vai ser utilizado nessa carona.</td>
 
 <a name="cobertura" />
 ### Cobertura de Testes - Frontend
+
 ![](http://i.imgur.com/oybdOdU.png)
+![](http://i.imgur.com/uQw5got.png)
+![](http://i.imgur.com/P6lSS2X.png)
+
+Duas classes não atingiram os critérios estabelecidos.
 
 <a name="codeclimate2" />
 ### Nota final Code Climate - Backend
