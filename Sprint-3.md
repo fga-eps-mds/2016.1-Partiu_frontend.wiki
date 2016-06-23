@@ -250,4 +250,4 @@ Duas classes feriram os critérios definidos, por terem duplicação de código.
 
 <a name="cobertura2" />
 ### Cobertura de Testes - Backend
-COLOCAR
+![](http://i.imgur.com/UituBhu.png)
