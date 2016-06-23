@@ -1,23 +1,15 @@
 [[images/banner.png]]
 
-***
-> 
 # Partiu! Carona entre amigos
 
-> A aplicação Partiu! é voltada para quem necessita daquela mão amiga para pegar uma carona, dividir os custos do combustível para se locomover ou ajudar as pessoas a chegarem ao seu destinho, baseado no seu círculo de amigos do Facebook, veja quem está precisando de uma carona, quem está oferecendo, para aonde vão, se é aquela carona amiga ou se é para rachar a conta, o Partiu! está aí para te ajudar.
+A aplicação Partiu! é voltada para quem necessita daquela mão amiga para pegar uma carona, dividir os custos do combustível para se locomover ou ajudar as pessoas a chegarem ao seu destinho, baseado no seu círculo de amigos do Facebook, veja quem está precisando de uma carona, quem está oferecendo, para aonde vão, se é aquela carona amiga ou se é para rachar a conta, o Partiu! está aí para te ajudar.
 
-***
+## [[Equipe do Projeto]]
 
-> ##[[Equipe do Projeto]]
-
-***
-
-> ## Release 1
+## Release 1
 A documentação e resultados obtidos referente à primeira release do desenvolvimento do projeto, o qual utilizou se da metodologia de desenvolvimento tradicional (RUP) durante a primeira release, pode ser encontrada na Wiki do [Redmine UnB](http://lappis.unb.br/redmine/projects/grupo-22/wiki).
 
-***
-
-> ##Release 2
+## Release 2
 * **Planejamento**
     * [[Backlog]]
 * **Sprints**
@@ -40,14 +32,11 @@ A documentação e resultados obtidos referente à primeira release do desenvolv
 * **Encerramento do Projeto**
     * [[Relatório de fechamento do Projeto]]
 
-***
 
-> ##Custo do Projeto
+## Custo do Projeto
 * **Release 1**
     * R$ 29.529,76
 * **Release 2**
     * R$ 8.112,63
 * **Custo Total**
     * R$ 37.642,39
-
-***
