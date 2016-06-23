@@ -3,6 +3,10 @@
 1. <a href="#burn">Burndown.</a>
 1. <a href="#historias">Histórias planejadas.</a>
 1. <a href="#retrospectiva">Retrospectiva</a>
+1. <a href="#codeclimate">Resultado Code Climate - Frontend</a>
+1. <a href="#cobertura">Cobertura de Testes - Frontend</a>
+1. <a href="#codeclimate2">Resultado Code Climate - Backend</a>
+1. <a href="#cobertura2">Cobertura de Testes - Backend</a>
 
 <a name="burn" />
 ### Burndown
@@ -229,3 +233,19 @@ Os detalhes não podem ultrapassar o container de conteúdo da aplicação (cria
 ||Membros desmotivados.||
 ||Falta de foco.||
 ||Falta de responsabilidade com a história.||
+
+<a name="codeclimate" />
+### Nota final Code Climate - Frontend
+COLOCAR
+
+<a name="cobertura" />
+### Cobertura de Testes - Frontend
+COLOCAR
+
+<a name="codeclimate2" />
+### Nota final Code Climate - Backend
+COLOCAR
+
+<a name="cobertura2" />
+### Cobertura de Testes - Backend
+COLOCAR
