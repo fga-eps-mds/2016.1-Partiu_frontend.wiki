@@ -180,6 +180,8 @@ Salvar o veículo que vai ser utilizado nessa carona.</td>
 ### Nota final Code Climate - Backend
 ![](http://i.imgur.com/FVzyxEm.png)
 
+Os critérios de complexidade e bug risk não foram quebrados, mas a nota foi abaixo do estabelecido por problemas de duplicação.
+
 <a name="cobertura2" />
 ### Cobertura de Testes - Backend
 ![](http://i.imgur.com/HzwSTTo.png)
