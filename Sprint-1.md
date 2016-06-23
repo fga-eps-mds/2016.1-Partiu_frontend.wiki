@@ -52,7 +52,7 @@
   </tr>
   <tr>
     <td>Pontuação:</td>
-    <td>3 pontos.</td>
+    <td>5 pontos.</td>
   </tr>
   <tr>
     <td>Responsáveis:</td>
