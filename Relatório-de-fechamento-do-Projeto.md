@@ -103,3 +103,10 @@ Para facilitar a execução dos testes, utilizando uma interface padrão, foi co
 ### PlayStore
 
 Embora não tenha sido viável a criação de scripts para o deploy automático do APK na PlayStore, a implantação da aplicação na PlayStore é uma conquista notável na visão da equipe, que demonstra o comprometimento com o desenvolvimento do software e principalmente com a entrega. Pois a equipe entende que não se pode dizer que pratica-se Engenharia de Software sem passar por todas as disciplinas dela, incluindo a implantação em ambiente de produção, que nota-se ser uma preocupação secundária na maioria dos projetos de GPP/MDS, e onde observa-se os maiores problemas que a equipe enfrentou.
+
+## Testes e Qualidade
+
+A equipe se preocupou bastante com testes e qualidade do software, realizando o tracking a cada sprint, e tentando refatorar sempre que necessário o código para que as metas de qualdiade definidas no inicio do projeto fossem cumpridas. O que foi alcançado com êxito e acima do esperado.
+
+Em relação aos testes, desde a Release 1, conseguiu-se alcançar mais de 90% de cobertura de teste dpo tipo S0 no backend, e ao final da Release 2, conseguiu-se alcançar a marca de 99% de cobertura S0. Entendemos que a cobertura do tipo S0 não é a mais adequada e não garante que nosso software está livre de falhas. Porém, já é uma sinalização de que a equipe está comprometida a continuar melhorando e aperfeiçoando os testes dos produtos que desenvolve.
+
