@@ -4,7 +4,7 @@
 
 [[images/evmagile.png]]
 
-<small>[Link para a imagem](https://github.com/fga-gpp-mds/2016.1-Partiu_frontend/wiki/images/evmagile.png)</small>
+<small>[Ampliar imagem](https://github.com/fga-gpp-mds/2016.1-Partiu_frontend/wiki/images/evmagile.png)</small>
 
 **Siglas:**
 - PRP - Pontos Planejados para 2a Release
