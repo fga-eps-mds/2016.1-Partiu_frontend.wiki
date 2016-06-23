@@ -234,7 +234,11 @@
 
 <a name="codeclimate" />
 ### Nota final Code Climate - Frontend
-COLOCAR
+![](http://i.imgur.com/YaAUYTy.png)
+#### Qualidade não atingida
+Nesta sprint, duas classes do frontend não atingiram a qualidade determinada no plano de qualidade: a vehicleCtrl, que feriu o número de bugrisks e a nota por classe do CodeClimate, e a rideCtrl, pelos mesmos motivos.
+![](http://i.imgur.com/sAxU5rJ.png)
+![](http://i.imgur.com/kjYZ4nU.png)
 
 <a name="cobertura" />
 ### Cobertura de Testes - Frontend
