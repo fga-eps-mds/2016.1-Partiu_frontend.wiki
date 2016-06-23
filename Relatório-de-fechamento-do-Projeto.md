@@ -6,7 +6,11 @@ Para a concretização desses objetivos, foram planejados duas Releases, uma uti
 
 ## Escopo
 
-- Criar 
+- Login com Facebook
+- Manter Carona (Exibir, Editar, Pesquisar)
+- Exibir Perfil
+
+O escopo planejado não foi concluído em sua totalidade. Embora tenham sido desenvolvidas, havia um bug no login com Facebook na build gerada para Android que impossibilitava totalmente o funcionamento da aplicação em sua plataforma alvo. Entendemos que a falta de experiência em ambiente de produção resultou nessa falha, pois não havia a preocupação com a plataforma alvo, e focava-se apenas em validar as histórias em desenvolvimento.
 
 ## Tempo
 
