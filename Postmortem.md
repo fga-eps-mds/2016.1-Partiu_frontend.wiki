@@ -42,7 +42,7 @@ O objetivo desta seção é formalizar e registrar um histórico das decisões q
 
 * Trabalhar em equipe
 * O que é metodologias de desenvolvimento e gerênciamento de projetos na prática
-* Importância da metodologia de desenvolvimento do software
+* Importância da metodologia de desenvolvimento de software
 * Como evoluir
 * Novas linguagens e tecnologias
 * Como funciona a integração entre serviços e APIs
@@ -50,12 +50,14 @@ O objetivo desta seção é formalizar e registrar um histórico das decisões q
 * Conter as expectativas e ser mais realista
 * Dimensionar melhor o escopo do produto
 * Entregar um produto final
-* É preciso ter maturidade para que a integração contínua seja benéfica
-* É preciso ter maturidade para que metodologias adaptativas funcionem
+* Que é preciso ter maturidade para que a integração contínua seja benéfica
+* Que é preciso ter maturidade para que metodologias adaptativas funcionem
 * Ambiente de produção é totalmente diferente de ambiente de desenvolvimento
 
 ### 6. Considerações finais
 
+* JavaScript é uma bomba! Mas nós sabemos como desarmá-la.
+* É possível testar JavaScript! #YesWeDidIt!
 * Somos uma equipe integrada!
 * É preciso ter foco no produto! 
 * Se o escopo é grande, diminua!
