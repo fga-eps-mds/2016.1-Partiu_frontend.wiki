@@ -56,7 +56,7 @@ O objetivo desta seção é formalizar e registrar um histórico das decisões q
 
 ### 6. Considerações finais
 
-* JavaScript é uma bomba! Mas nós sabemos como desarmá-la.
+* JavaScript é uma bomba, mas nós sabemos como desarmá-la!
 * É possível testar JavaScript! #YesWeDidIt!
 * Somos uma equipe integrada!
 * É preciso ter foco no produto! 
