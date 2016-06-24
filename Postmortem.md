@@ -54,7 +54,7 @@ O objetivo desta seção é formalizar e registrar um histórico das decisões q
 * É preciso ter maturidade para que metodologias adaptativas funcionem
 * Ambiente de produção é totalmente diferente de ambiente de desenvolvimento
 
-### 6 - Considerações finais
+### 6. Considerações finais
 
 * Somos uma equipe integrada!
 * É preciso ter foco no produto! 
