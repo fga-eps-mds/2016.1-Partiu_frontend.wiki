@@ -40,8 +40,8 @@ O objetivo desta seção é formalizar e registrar um histórico das decisões q
 
 ### 5. O que a equipe aprendeu com o projeto
 
-* Trabalhar em grupo
-* Metodologias de Desenvolvimento na prática
+* Trabalhar em equipe
+* O que é metodologias de desenvolvimento e gerênciamento de projetos na prática
 * Importância da metodologia de desenvolvimento do software
 * Como evoluir
 * Novas linguagens e tecnologias
@@ -49,6 +49,10 @@ O objetivo desta seção é formalizar e registrar um histórico das decisões q
 * O que é um termo de privacidade e como fazê-lo
 * Conter as expectativas e ser mais realista
 * Dimensionar melhor o escopo do produto
+* Entregar um produto final
+* É preciso ter maturidade para que a integração contínua seja benéfica
+* É preciso ter maturidade para que metodologias adaptativas funcionem
+* Ambiente de produção é totalmente diferente de ambiente de desenvolvimento
 
 ### 6 - Considerações finais
 
@@ -57,4 +61,5 @@ O objetivo desta seção é formalizar e registrar um histórico das decisões q
 * Se o escopo é grande, diminua!
 * Não subestime uma nova tecnologia!
 * Dê o seu melhor! Mas a saúde vem em primeiro lugar!
+* Quero ver no ambiente de produção!
 * Partiu!
