@@ -30,3 +30,31 @@ O objetivo desta seção é formalizar e registrar um histórico das decisões q
 * Distribuição de conhecimento: não foi efetiva a distribuição de conhecimento. Deveria ter tido mais pareamento. No entanto, a dificuldade de encontrar um lugar apropriado para pareamento foi o que mais impossibilitou o pareamento. Infelizmente a faculdade não tem infraestrutura adequada para um curso de Engenharia de Software, e os alunos tem que se virar para conseguir usar a internet.
 
 * Falta de comprometimento de alguns membros da equipe.
+
+### 4. Considerações sobre o produto final
+
+* Mal acabado esteticamente
+* Atualmente não é uma opção viável para o problema de caronas
+* O produto é satisfatório dentro do prazo e limitações que foram impostas
+* A equipe acreditava que poderia ter conseguido criar um produto melhor
+
+### 5. O que a equipe aprendeu com o projeto
+
+* Trabalhar em grupo
+* Metodologias de Desenvolvimento na prática
+* Importância da metodologia de desenvolvimento do software
+* Como evoluir
+* Novas linguagens e tecnologias
+* Como funciona a integração entre serviços e APIs
+* O que é um termo de privacidade e como fazê-lo
+* Conter as expectativas e ser mais realista
+* Dimensionar melhor o escopo do produto
+
+### 6 - Considerações finais
+
+* Somos uma equipe integrada!
+* É preciso ter foco no produto! 
+* Se o escopo é grande, diminua!
+* Não subestime uma nova tecnologia!
+* Dê o seu melhor! Mas a saúde vem em primeiro lugar!
+* Partiu!
