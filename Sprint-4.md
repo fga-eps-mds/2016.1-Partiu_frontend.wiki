@@ -147,13 +147,15 @@ Não deve ser possível entrar mais pessoas que o limite da carona.
 [[images/s04-4.png]]
 [[images/s04-5.png]]
 [[images/sprint04frontgpa.png]]
+
+Algumas classes não atingiram os critérios definidos no plano de qualidade, principalmente pelas métricas de BugRisk e de duplicação. Somente uma classe teve alta complexidade.
 <a name="cobertura" />
 ### Cobertura de Testes - Frontend
 [[images/sprint04frontend.png]]
 <a name="codeclimate2" />
 ### Nota final Code Climate - Backend
 [[images/sprint04backgpa.png]]
-
+Não se atingiu a nota máxima devido a trechos de código duplicado.
 <a name="cobertura2" />
 ### Cobertura de Testes - Backend
 [[images/sprint04backend.png]]
