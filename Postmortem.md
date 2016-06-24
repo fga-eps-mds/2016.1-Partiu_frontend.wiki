@@ -24,3 +24,9 @@ O objetivo desta seção é formalizar e registrar um histórico das decisões q
 * Inconsistências com as pontuações, identificadores das histórias, GPP não soube administrar as mudanças de pontuações no início do projeto.
 
 * Decidir utilizar o Zenhub para gerenciar as issues e burndowns se mostrou uma decisão problemática. Pois diminuiu o controle da equipe sobre a atualização das dívidas técnicas das sprints.
+
+* Má escolha de tecnologia. Ao final, não conseguimos criar uma build para iOS. Se essa impossibilidade tivesse sido levantada desde o ínício, optaríamos por utilizar Java p/ Android.
+
+* Distribuição de conhecimento: não foi efetiva a distribuição de conhecimento. Deveria ter tido mais pareamento. No entanto, a dificuldade de encontrar um lugar apropriado para pareamento foi o que mais impossibilitou o pareamento. Infelizmente a faculdade não tem infraestrutura adequada para um curso de Engenharia de Software, e os alunos tem que se virar para conseguir usar a internet.
+
+* Falta de comprometimento de alguns membros da equipe.
