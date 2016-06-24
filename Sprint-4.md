@@ -155,6 +155,7 @@ Algumas classes não atingiram os critérios definidos no plano de qualidade, pr
 <a name="codeclimate2" />
 ### Nota final Code Climate - Backend
 [[images/sprint04backgpa.png]]
+
 Não se atingiu a nota máxima devido a trechos de código duplicado.
 <a name="cobertura2" />
 ### Cobertura de Testes - Backend
