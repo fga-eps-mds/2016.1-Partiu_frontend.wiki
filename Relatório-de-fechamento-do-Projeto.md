@@ -122,9 +122,9 @@ Em relação aos testes, desde a Release 1, conseguiu-se alcançar mais de 90% d
 
 ## Frontend
 
-No frontend, não se alcançou a meta de 90% de cobertura do tipo S0, porém, essa dificuldade é inerente ao JavaScript e ao AngularJS/Ionic, que tornam a tarefa de testar muito mais custosa e complicada. Entendemos que 73% de cobertura do tipo S0 no frontend é uma marca louvável pelo retrospecto dos outros projetos de GPP/MDS que também utilizavam JavaScript.
+No frontend, não se alcançou a meta de 90% de cobertura do tipo S0, porém, essa dificuldade é inerente ao JavaScript e ao AngularJS/Ionic, que tornam a tarefa de testar muito mais custosa e complicada. Entendemos que 85% de cobertura do tipo S0 no frontend é uma marca louvável pelo retrospecto dos outros projetos de GPP/MDS que também utilizavam JavaScript.
 
-Partiu! foi o primeiro projeto a não desistir da tarefa de testar JavaScript e que conseguiu alcançar uma valor considerável de cobertura. É importante destacar, que não só alcançamos 73% de cobertura em testes unitários, como testamos as principais funcionalidades do software através de testes de integração, algo também inédito em aplicações JavaScript de MDS/GPP.
+Partiu! foi o primeiro projeto a não desistir da tarefa de testar JavaScript e que conseguiu alcançar uma valor considerável de cobertura. É importante destacar, que não só alcançamos 85% de cobertura em testes unitários, como testamos as principais funcionalidades do software através de testes de integração, algo também inédito em aplicações JavaScript de MDS/GPP.
 
 Esperamos que ao sermos os primeiros a mostrar que é possível testar JavaScript em MDS/GPP, possam vir muitos outros projetos que cheguem ainda mais longe do que nós.
 
