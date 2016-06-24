@@ -22,6 +22,7 @@ A documentação e resultados obtidos referente à primeira release do desenvolv
 * **Monitoramento**
     * [[EVM Agile]]
     * [[Documento de Aquisições]]
+    * [[BurnDown do Projeto]]
 * **Solução**
     * [link para PlayStore](https://play.google.com/apps/testing/com.mdsgpp.partiuapp)
 * **Encerramento Release 2**
