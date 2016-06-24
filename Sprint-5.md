@@ -145,7 +145,18 @@ Não deve ser possível entrar mais pessoas que o limite da carona.
     <td>Pontuação:</td>
     <td>5 pontos.</td>
   </tr>
-  <tr>
+  <tr>|Pontos positivos|Pontos negativos|A melhorar|
+|------|---------|-------|
+|Ganho de conhecimento de teste|Falta de tempo|Pareamento|
+|Mais ajuda da equipe|Sprint menor||
+|Suporte de GPP|Quebrar codigo para passar teste||
+|Foco de GPP|Falta de atenção e comprometimento||
+|Código não foi bem cuidado||
+|Dependência de membros da equipe específicos||
+|Falta de conhecimentopara para levantar ambiente de determinados membros||
+|Não ler a documentação||
+|Commmits e PR mal feitos||
+|Numeração da historia||
     <td>Responsáveis:</td>
     <td>Wilton, Dylan, Vital e Gustavo.</td>
   </tr>
@@ -156,7 +167,16 @@ Não deve ser possível entrar mais pessoas que o limite da carona.
 
 |Pontos positivos|Pontos negativos|A melhorar|
 |------|---------|-------|
-||||
+|Ganho de conhecimento de teste|Falta de tempo|Pareamento|
+|Mais ajuda da equipe|Sprint menor||
+|Suporte de GPP|Quebrar codigo para passar teste||
+|Foco de GPP|Falta de atenção e comprometimento||
+|Código não foi bem cuidado||
+|Dependência de membros da equipe específicos||
+|Falta de conhecimentopara para levantar ambiente de determinados membros||
+|Não ler a documentação||
+|Commmits e PR mal feitos||
+|Numeração da historia||
 
 <a name="codeclimate" />
 ### Nota final Code Climate - Frontend
