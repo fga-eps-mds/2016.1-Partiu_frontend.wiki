@@ -169,6 +169,8 @@ Não deve ser possível entrar mais pessoas que o limite da carona.
 [[images/s056.png]]
 [[images/s05frontgpa.png]]
 
+Algumas outras classes tiveram nota 1 na métrica de BugRisk, somente uma classe teve alta complexidade.
+
 <a name="cobertura" />
 ### Cobertura de Testes - Frontend
 
@@ -181,3 +183,5 @@ Não deve ser possível entrar mais pessoas que o limite da carona.
 ### Cobertura de Testes - Backend
 
 [[images/sprint5backend.png]]
+
+Não se atingiu nota máxima, devido a códigos duplicados.
