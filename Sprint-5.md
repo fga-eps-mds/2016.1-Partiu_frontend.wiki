@@ -178,10 +178,10 @@ Algumas outras classes tiveram nota 1 na métrica de BugRisk, somente uma classe
 <a name="codeclimate2" />
 ### Nota final Code Climate - Backend
 
+Não se atingiu nota máxima, devido a códigos duplicados em algumas classes.
+
 [[images/s05backgpa.png]]
 <a name="cobertura2" />
 ### Cobertura de Testes - Backend
 
 [[images/sprint5backend.png]]
-
-Não se atingiu nota máxima, devido a códigos duplicados.
