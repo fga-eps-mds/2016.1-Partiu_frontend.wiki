@@ -165,6 +165,8 @@ Não deve ser possível entrar mais pessoas que o limite da carona.
 [[images/s052.png]]
 [[images/s053.png]]
 [[images/s054.png]]
+[[images/s055.png]]
+[[images/s056.png]]
 [[images/s05frontgpa.png]]
 
 <a name="cobertura" />
