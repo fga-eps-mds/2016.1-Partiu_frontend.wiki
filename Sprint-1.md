@@ -18,6 +18,34 @@
 
 <table>
   <tr>
+    <td colspan="2"><b>US05 - Integração do Facebook no aplicativo Android.</b></td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Eu, como desenvolvedor, desejo corrigir a integração do aplicativo Android com Facebook para que o comportamento do aplicativo android seja o mesmo do local.</td>
+  </tr>
+  <tr>
+    <td>Critérios de Aceitação:</td>
+    <td>
+      <li>O APK gerado deve funcionar em dispositivos android >= v4.0;</li>
+    </td>
+  </tr>
+  <tr>
+    <td>Pontuação:</td>
+    <td>8 pontos.</td>
+  </tr>
+  <tr>
+    <td>Responsáveis:</td>
+    <td>Sconetto.</td>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Concluído.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <td colspan="2"><b>US10 - Corrigir id do frontend.</b></td>
   </tr>
   <tr>
