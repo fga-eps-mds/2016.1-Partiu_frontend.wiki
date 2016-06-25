@@ -29,7 +29,7 @@ A documentação e resultados obtidos referente à primeira release do desenvolv
     * [Notas de Release](https://github.com/fga-gpp-mds/2016.1-Partiu_frontend/releases)
     * [[Postmortem]]
 * **Apresentação**
-    * [Google Drive](https://docs.google.com/presentation/d/12T6WWG9GprvIdWMzvu0jw9KcZqBI62g1VZ7-ZVxUWbU/edit)
+    * [Google Drive](https://docs.google.com/presentation/d/12T6WWG9GprvIdWMzvu0jw9KcZqBI62g1VZ7-ZVxUWbU/edit#slide=id.g14798e3669_0_103)
 * **Encerramento do Projeto**
     * [[Relatório de fechamento do Projeto]]
 
