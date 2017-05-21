@@ -168,11 +168,9 @@ Salvar o veículo que vai ser utilizado nessa carona.</td>
 ||MDS não está evoluindo como o esperado.||
 ||Incoerência das informações passadas à MDS e GPP.||
 
-<a name="codeclimate" />
 ### Nota final Code Climate - Frontend
 ![](http://i.imgur.com/NP3E8pS.png)
 
-<a name="cobertura" />
 ### Cobertura de Testes - Frontend
 
 ![](http://i.imgur.com/oybdOdU.png)
@@ -181,12 +179,10 @@ Salvar o veículo que vai ser utilizado nessa carona.</td>
 
 Duas classes não atingiram os critérios estabelecidos.
 
-<a name="codeclimate2" />
 ### Nota final Code Climate - Backend
 ![](http://i.imgur.com/FVzyxEm.png)
 
 Os critérios de complexidade e bug risk não foram quebrados, mas a nota foi abaixo do estabelecido por problemas de duplicação.
 
-<a name="cobertura2" />
 ### Cobertura de Testes - Backend
 ![](http://i.imgur.com/HzwSTTo.png)
