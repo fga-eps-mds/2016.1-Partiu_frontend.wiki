@@ -232,7 +232,6 @@
 ||Desatenção.||
 
 
-<a name="codeclimate" />
 ### Nota final Code Climate - Frontend
 ![](http://i.imgur.com/YaAUYTy.png)
 #### Qualidade não atingida
@@ -240,15 +239,12 @@ Nesta sprint, duas classes do frontend não atingiram a qualidade determinada no
 ![](http://i.imgur.com/sAxU5rJ.png)
 ![](http://i.imgur.com/kjYZ4nU.png)
 
-<a name="cobertura" />
 ### Cobertura de Testes - Frontend
 A Sprint 0 não conteve testes no frontend.
 
-<a name="codeclimate2" />
 ### Nota final Code Climate - Backend
 ![](http://i.imgur.com/lGxyUKy.png)
 Observação: A nota ser 4.0 (máxima) implica em nenhum critério do Plano de Qualidade ter sido quebrado. E, como ressaltado no planejamento do projeto, as métricas cedidas pela ferramenta são para cada classe, de modo que devem ser acompanhadas durante todo o desenvolvimento, e não podem ser colocadas na wiki (por serem de cada classe).
 
-<a name="cobertura2" />
 ### Cobertura de Testes - Backend
 ![](http://i.imgur.com/RBPK28T.png)
