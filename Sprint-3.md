@@ -218,7 +218,6 @@ Os detalhes não podem ultrapassar o container de conteúdo da aplicação (cria
   </tr>
 </table>
 
-<a name="retrospectiva" />
 ### Retrospectiva
 
 |Pontos positivos|Pontos negativos|A melhorar|
@@ -234,7 +233,6 @@ Os detalhes não podem ultrapassar o container de conteúdo da aplicação (cria
 ||Falta de foco.||
 ||Falta de responsabilidade com a história.||
 
-<a name="codeclimate" />
 ### Nota final Code Climate - Frontend
 ![](http://i.imgur.com/cUmjg3P.png)
 ![](http://i.imgur.com/ZKlxqQ3.png)
@@ -244,16 +242,13 @@ Os detalhes não podem ultrapassar o container de conteúdo da aplicação (cria
 
 Algumas classes não atingiram os critérios definidos no plano de qualidade, principalmente pelas métricas de BugRisk e de duplicação. Nenhuma métrica apresentou alta complexidade ciclomática.
 
-<a name="cobertura" />
 ### Cobertura de Testes - Frontend
 ![](http://i.imgur.com/GPTCP5B.png)
 
-<a name="codeclimate2" />
 ### Nota final Code Climate - Backend
 ![](http://i.imgur.com/jyhvRnt.png)
 
 Duas classes feriram os critérios definidos, por terem duplicação de código.
 
-<a name="cobertura2" />
 ### Cobertura de Testes - Backend
 ![](http://i.imgur.com/UituBhu.png)
