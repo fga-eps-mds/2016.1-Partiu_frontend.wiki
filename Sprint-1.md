@@ -195,22 +195,18 @@ O motorista deve aceitar ou recusar a entrada do passageiro na carona.</td>
 ||Aplicação com grande quantidade de bugs.||
 ||Má organização do repositório.||
 
-<a name="codeclimate" />
 ### Nota final Code Climate - Frontend
 ![](http://i.imgur.com/ct83SbT.png)
 
 As classes que feriam os critérios do plano de qualidade foram corrigidas nesta sprint.
 
-<a name="cobertura" />
 ### Cobertura de Testes - Frontend
 Embora na sprint 1 testes já tenham sido feitos, a configuração da cobertura ainda não estava presente.
 
-<a name="codeclimate2" />
 ### Nota final Code Climate - Backend
 ![](http://i.imgur.com/vBSzFCG.png)
 
 Nenhuma classe feriu os critérios estabelecidos no plano de qualidade.
 
-<a name="cobertura2" />
 ### Cobertura de Testes - Backend
 ![](http://i.imgur.com/swchFjt.png)
